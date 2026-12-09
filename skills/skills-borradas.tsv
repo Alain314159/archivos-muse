@@ -1,0 +1,337 @@
+deleted_skill	covered_by
+2d-games	d-games
+3d-games	d-games-1
+3d-web-experience	d-web-experience
+a-evolve	evolving-ai-agents
+accelerate	huggingface-accelerate
+agent-backend-architect	backend-architect
+agent-event-sourcing-architect	event-sourcing-architect
+agent-first-browse	Agent-first-browse
+agentdb-advanced-features	agentdb-advanced
+agentdb-learning-plugins	agentdb-learning
+agentdb-performance-optimization	agentdb-optimization
+agents-autogpt	autogpt-agents
+agents-langchain	langchain
+agents-llamaindex	llamaindex
+analyzing-android-malware-with-apktool	reverse-engineering-android-malware-with-jadx
+analyzing-threat-actor-ttps-with-mitre-navigator	analyzing-threat-actor-ttps-with-mitre-attack
+analyzing-tls-certificate-transparency-logs	auditing-tls-certificate-transparency-logs; analyzing-certificate-transparency-for-phishing
+anysearch-skill	anysearch
+api-documentation-writer	api-documentation-generator
+architect-review	agent-architect-review
+artifacts-builder	web-artifacts-builder
+audiocraft	multimodal-audiocraft
+autogpt	autogpt-agents
+awq	awq-quantization
+axolotl	cross-group: fine-tuning-axolotl
+backend-security-coder	agent-backend-security-coder
+bigcode-evaluation-harness	evaluating-code-models
+bionemo-codonfm-finetune	codonfm-finetune
+bionemo-complexa-evaluate-pdbs	complexa-evaluate-pdbs
+bionemo-cupotential-benchmark	cupotential-benchmark
+bionemo-cupotential-install	cupotential-install
+bionemo-cupotential-openmm	cupotential-openmm
+bionemo-cupotential-validate	cupotential-validate
+bionemo-drug-discovery-pipeline	drug-discovery-pipeline
+bionemo-genomics-workflow-acceleration	genomics-workflow-acceleration
+bionemo-msa-structure-prediction-pipeline	msa-structure-prediction-pipeline
+bionemo-nvmolkit-usage	nvmolkit-usage
+bitsandbytes	quantizing-models-bitsandbytes
+blip-2	multimodal-blip-2
+blip-2-vision-language	cross-group: multimodal-blip-2
+boltz2-nim	bionemo-boltz2-nim
+brand-guidelines	brand-guidelines-anthropic
+brand-guidelines-community	brand-guidelines-anthropic
+candidate	baseline
+candidate-skill	baseline-skill
+capsule_crm-automation	capsule-crm-automation
+captions	transcript
+caveman-commit	cross-group: genshijin-commit
+cc-skill-backend-patterns	backend-patterns
+cc-skill-strategic-compact	strategic-compact
+clickhouse-io	cc-skill-clickhouse-io
+cloud	browser-use-cloud
+codebase-cleanup-tech-debt	code-refactoring-tech-debt
+codonfm-setup	bionemo-codonfm-setup
+compiler	ara-compiler
+composition-patterns	vercel-composition-patterns
+comprehensive-review-pr-enhance	git-pr-workflows-pr-enhance
+concise-planning	create-plan
+context-management-context-restore	code-refactoring-context-restore
+context7-docs	cross-group: documentation-lookup
+convex-migrate	convex-migrate-rehearse
+cosmos-policy	evaluating-cosmos-policy
+cuequivariance-jax	bionemo-cuequivariance-jax
+cuequivariance-torch	bionemo-cuequivariance-torch
+d3-viz	claude-d3js-skill
+dark-mode-design	dark-mode-converter
+data-processing-nemo-curator	nemo-curator
+data-processing-ray-data	ray-data
+database-architect	agent-database-architect
+demo_skill	carriers
+dependency-management-deps-audit	codebase-cleanup-deps-audit
+detecting-credential-dumping-techniques	detecting-t1003-credential-dumping-with-edr
+detecting-exfiltration-over-dns-with-zeek	detecting-dns-exfiltration-with-dns-query-analysis
+detecting-living-off-the-land-with-lolbas	detecting-living-off-the-land-attacks
+develop-web-game	openai-develop-web-game
+devops-cloud-bundle	cloud-devops
+diffdock-nim	bionemo-diffdock-nim
+distributed-training-accelerate	huggingface-accelerate
+distributed-training-deepspeed	deepspeed
+distributed-training-pytorch-lightning	pytorch-lightning-distributed
+distributed-training-ray-train	ray-train
+doc	openai-doc
+doc-generator	cross-group: api-documentation
+docs-architect	agent-docs-architect
+documentation-generation-doc-generate	code-documentation-doc-generate
+durable-objects	cross-group: cloudflare-durable-objects
+ecc-council	cross-group: council
+ecommerce-seo	seo-ecommerce
+emerging-techniques-knowledge-distillation	knowledge-distillation
+emerging-techniques-long-context	long-context
+emerging-techniques-moe-training	moe-training
+emerging-techniques-speculative-decoding	speculative-decoding
+en	cross-group: exam-cram
+error-diagnostics-error-analysis	error-debugging-error-analysis
+evaluation-bigcode-evaluation-harness	evaluating-code-models
+everyinfra-alibaba1688	cross-group: everyinfra-data
+evo2-nim	bionemo-evo2-nim
+experiment-tracking-swanlab	cross-group: swanlab
+fastify	fastify-best-practices
+fillout-forms-automation	fillout_forms-automation
+fine-tuning-llama-factory	llama-factory
+fine-tuning-peft	peft-fine-tuning
+flash-attention	optimizing-attention-flash
+foreign-academic-handout-completer-plus	foreign-academic-handout-completer
+frontend-design	anthropic-frontend-design
+frontend-dev-guidelines	frontend-development
+gguf	gguf-quantization
+gh-fix-ci	openai-gh-fix-ci
+git-commit-formatter	cross-group: genshijin-commit
+google-ads-copy	google-ads
+google-cloud-auth	google-cloud-recipe-auth
+google-search-console	search-console
+google_maps-automation	google-maps-automation
+googlecalendar-automation	google-calendar-automation, agent-mail-automation
+googledrive-automation	google-drive-automation
+gpt-image-ace	gpt-image-by-acedatacloud
+grill-me	grill-with-docs
+grilling	antfu-query
+grok-video-ace	grok-video
+gstack-openclaw-office-hours	cross-group: office-hours
+happyhorse-ace	happyhorse-video
+happyhorse-by-acedatacloud	happyhorse-video
+homelab-network-setup	linux-homelab-network
+homelab-pihole-dns	linux-pihole-dns
+homelab-vlan-segmentation	linux-vlan-segmentation
+homelab-wireguard-vpn	linux-wireguard-vpn
+hosted-agents-v2-py	agents-v2-py
+hqq	hqq-quantization
+humanizer-zh	humanizer-zh-next
+hunting-for-command-and-control-beaconing	hunting-for-beaconing-with-frequency-analysis
+hunting-for-process-injection-techniques	detecting-process-injection-techniques, detecting-t1055-process-injection-with-sysmon
+hunting-for-registry-persistence-mechanisms	hunting-for-persistence-mechanisms-in-windows; hunting-for-registry-run-key-persistence
+hunting-for-scheduled-task-persistence	hunting-for-persistence-mechanisms-in-windows; hunting-for-suspicious-scheduled-tasks
+implementing-zero-trust-with-beyondcorp	implementing-beyondcorp-zero-trust-access-model
+inference-serving-llama-cpp	llama-cpp
+inference-serving-sglang	sglang
+inference-serving-tensorrt-llm	tensorrt-llm
+inference-serving-vllm	serving-llms-vllm
+infrastructure-modal	modal-serverless-gpu
+internal-comms	cross-group: team-communications
+internal-comms-anthropic	internal-comms
+internal-comms-community	internal-comms
+internal-email-composer	email-composer
+jupyter-notebook	openai-jupyter-notebook
+kermt-monitor	bionemo-kermt-monitor
+kubernetes-architect	agent-kubernetes-architect
+lambda-labs	infrastructure-lambda-labs
+lambda-labs-gpu-cloud	infrastructure-lambda-labs
+langsmith	langsmith-observability
+linkedin-cli	linkedin
+linkedin-optimizer	profile-optimizer + linkedin-profile-optimizer + linkedin-profile
+lintlang-audit	lintlang
+litgpt	implementing-llms-litgpt
+lm-evaluation-harness	evaluation-lm-evaluation-harness
+local-edit	local-edit-scope
+mamba	mamba-architecture
+markdown-converter	markitdown
+mcp-apps-builder	chatgpt-app-builder
+mcp_mismatched_skill	safe_skill
+mechanistic-interpretability-nnsight	nnsight-remote-interpretability
+mechanistic-interpretability-saelens	sparse-autoencoder-training
+mechanistic-interpretability-transformer-lens	transformer-lens-interpretability
+meeting-insights-analyzer	meeting-analyzer
+megatron-core	distributed-training-megatron-core
+memory-poisoning-detection	memory-rag-poisoning-detection
+methodology-advisor	source-command-methodology-advisor
+miles	post-training-miles
+mlops-weights-and-biases	weights-and-biases
+modal	cross-group: modal-serverless-gpu
+model-architecture-litgpt	implementing-llms-litgpt
+model-architecture-mamba	mamba-architecture
+model-architecture-rwkv	rwkv-architecture
+model-architecture-torchtitan	distributed-llm-pretraining-torchtitan
+molmim-nim	bionemo-molmim-nim
+move-code-quality-skill	move-code-quality
+msa-search-nim	bionemo-msa-search-nim
+multimodal-clip	clip
+multimodal-llava	llava
+multimodal-segment-anything	segment-anything-model
+nano-banana	nanobanana, nano-banana-image
+nano-banana-ace	nano-banana-image
+nano-banana-by-acedatacloud	nano-banana-image
+nano-banana-image-ad	chatgpt-image-ad, image-ad-clone
+nano-banana-pro	nanobanana
+nemo-evaluator	evaluation-nemo-evaluator
+nnsight	nnsight-remote-interpretability
+notebooklm-skill	notebooklm
+notion-build-my-engineering-wiki	build-my-engineering-wiki
+notion-create-my-team-handbook	create-my-team-handbook
+nowait-reasoning-optimizer	nowait
+observability-langsmith	langsmith-observability
+observability-phoenix	phoenix-observability
+open-source	browser-use-open-source
+openai-gh-address-comments	gh-address-comments
+openai-netlify-deploy	netlify-deploy
+openai-yeet	yeet
+openfold2-nim	bionemo-openfold2-nim
+opengrep-rule-generator	opengrep-rule-generator-research
+openrlhf	openrlhf-training
+openvla-oft	fine-tuning-openvla-oft
+optimization-awq	awq-quantization
+optimization-bitsandbytes	quantizing-models-bitsandbytes
+optimization-flash-attention	optimizing-attention-flash
+optimization-gguf	gguf-quantization
+optimization-hqq	hqq-quantization
+orca-linear	linear-tickets
+organize-my-semester	notion-organize-my-semester
+pdf-anthropic	pdf
+pdf-processing	pdf
+peft	peft-fine-tuning
+performance-testing-review-ai-review	code-review-ai-ai-review
+performing-ssrf-vulnerability-exploitation	cross-group: exploiting-server-side-request-forgery
+phoenix	phoenix-observability
+plan-and-track-work	notion-planner
+plan-marketing-campaigns	notion-plan-marketing-campaigns
+planetscale-mysql	mysql
+planetscale-neki	neki
+playwright	openai-playwright
+playwright-browserstack	browserstack
+playwright-coverage	coverage
+playwright-fix	fix
+plugin	blender-kiln
+popup-cro	cross-group: popups
+post-training-openrlhf	openrlhf-training
+post-training-simpo	simpo-training
+post-training-slime	slime-rl-training
+post-training-torchforge	torchforge-rl-training
+post-training-trl-fine-tuning	fine-tuning-with-trl
+post-training-verl	verl-rl-training
+postgres	planetscale-postgres
+postgres-best-practices	supabase-postgres-best-practices
+postgres-schema-design	postgresql-table-design
+postiz-agent	postiz
+prisma-database-setup	prisma-orm-setup
+prisma-postgres	prisma-postgres-setup
+proteinmpnn-nim	bionemo-proteinmpnn-nim
+pyvene	mechanistic-interpretability-pyvene
+qdrant	qdrant-vector-search
+qwen-image-2	qwen-image-2-pro
+qwen-image-ace	qwen-image
+rag-chroma	chroma
+rag-faiss	faiss
+rag-qdrant	qdrant-vector-search
+rag-sentence-transformers	sentence-transformers
+raise-negotiation-prep	salary-negotiation-prep
+react-native-skills	vercel-react-native-skills
+reasoningbank-with-agentdb	reasoningbank-agentdb
+release-notes-drafter	update-release-notes; openseo-release-notes; write-release-notes
+remote-browser	browser-use-remote-browser
+remotion-video-editor	remotion-video
+report	playwright-report
+research	engineering-research
+research-manager	ara-research-manager
+resolving-merge-conflicts	workflow-merge-conflicts
+rfd4-proteina-nim	bionemo-rfd4-proteina-nim
+rfdiffusion-nim	bionemo-rfdiffusion-nim
+rigor-reviewer	ara-rigor-reviewer
+rwkv	rwkv-architecture
+saelens	sparse-autoencoder-training
+safety-alignment-constitutional-ai	constitutional-ai
+safety-alignment-llamaguard	llamaguard
+safety-alignment-nemo-guardrails	nemo-guardrails
+satori	Satori
+schema-markup-generator	schema-markup
+screenshot	openai-screenshot
+security-best-practices	openai-security-best-practices
+security-ownership-map	openai-security-ownership-map
+security-threat-model	openai-security-threat-model
+seedance-ace	seedance-video
+seedance-by-acedatacloud	seedance-video
+seedream	seedream-by-acedatacloud
+segment-anything	segment-anything-model
+sendbird-automation	sendbird-ai-chabot-automation
+seo-content-planner	seo-content-brief; seo-content-writer; content-planner
+set-up-my-project	notion-set-up-my-project
+similarweb-digitalrank-api-automation	similarweb_digitalrank_api-automation
+simpo	simpo-training
+skill-entry	oh-my-patent
+skypilot	infrastructure-skypilot
+slime	slime-rl-training
+source-command-add-new-project	source-command-sync-index
+source-command-full-maintenance	source-command-update-charts + source-command-review-readme + source-command-sync-data + source-command-review-frontend + source-command-sync-index
+spreadsheet	openai-spreadsheet
+sqp3_plain_english_clean	sqp3_plain_english_override
+stable-diffusion	multimodal-stable-diffusion
+stable-diffusion-image-generation	cross-group: multimodal-stable-diffusion
+stitch-design-md	design-md
+stitch-enhance-prompt	enhance-prompt
+stitch-react-vite-dashboard	react-vite-dashboard
+stitch-stitch-loop	stitch-loop
+stripe-connect-recommend	connect-recommend
+stripe-connect-required-verification-information	connect-required-verification-information
+stripe-metronome	metronome
+subtitles	transcript
+suede-directory	finder
+taste-design	stitch-taste-design
+taste-skill	design-taste-frontend
+tensorboard	mlops-tensorboard
+testrail	playwright-testrail
+tevm-evm	mcp
+thirdparty-emil-design-eng	emil-design-eng
+tokenization-sentencepiece	sentencepiece
+torchforge	torchforge-rl-training
+torchtitan	distributed-llm-pretraining-torchtitan
+training-llms-megatron	cross-group: distributed-training-megatron-core
+transformer-lens	transformer-lens-interpretability
+trl-fine-tuning	fine-tuning-with-trl
+understand-scrap-issues	resolve-scrap-issues
+unsplash-image	stock-images
+utm-parameter-generator	utm-link-generator
+v3-integration-deep	v3-deep-integration
+veo	veo-video
+veo-by-acedatacloud	veo-video
+veo-codex	veo-video
+vercel-react-best-practices	react-best-practices
+vercel-react-view-transitions	react-view-transitions
+verification-quality-assurance	verification-quality
+verl	verl-rl-training
+video-transcript	transcript
+vitess	planetscale-vitess
+vllm	serving-llms-vllm
+wan	wan-video
+wan-by-acedatacloud	wan-video
+wan-codex	wan-video
+weekly-project-digest	notion-weekly-project-digest
+winning-ads-orchestrator	winning-ads-engine
+wrangler	cloudflare-wrangler
+x-tweet-by-handle	x-tweet-by-url, x-tweet-search
+xero-budget-vs-actual-variance	quickbooks-budget-vs-actual-variance, xero-profit-and-loss-review
+yt	transcriptapi
+zh	exam-cram; exam-tutor
+zoho-bigin-automation	zoho_bigin-automation, agent-mail-automation
+zoho-inventory-automation	zoho_inventory-automation, agent-mail-automation
+zoho-invoice-automation	zoho_invoice-automation, agent-mail-automation
+zoho-mail-automation	zoho_mail-automation, agent-mail-automation
+zoho_books-automation	zoho-books-automation

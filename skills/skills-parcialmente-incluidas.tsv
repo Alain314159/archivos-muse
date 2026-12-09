@@ -1,0 +1,2374 @@
+retained_skill	partially_included_in
+AgenticAlgorithmEngineering	aae
+LQF_Machine_Learning_Expert_Guide	agent-neural-network
+Satori	compact
+VibeSec-Skill	security-bounty-hunter
+ab-create-goal	ab-create-roadmap, ab-create-task, ab-extend-goal, ab-extend-task, ab-start-roadmap, ab-start-task
+ab-create-roadmap	ab-create-goal, ab-create-task, ab-extend-goal, ab-extend-task, ab-start-roadmap, ab-start-task
+ab-create-task	ab-create-goal, ab-create-roadmap, ab-extend-goal, ab-extend-task, ab-start-roadmap, ab-start-task
+ab-extend-goal	ab-create-goal, ab-create-roadmap, ab-create-task, ab-extend-task, ab-start-roadmap, ab-start-task
+ab-extend-task	ab-create-goal, ab-create-roadmap, ab-create-task, ab-extend-goal, ab-start-roadmap, ab-start-task
+ab-start-roadmap	ab-create-goal, ab-create-roadmap, ab-create-task, ab-extend-goal, ab-extend-task, ab-start-task
+ab-start-task	ab-create-goal, ab-create-roadmap, ab-create-task, ab-extend-goal, ab-extend-task, ab-start-roadmap
+ab-testing	suede-ab-testing
+academic-paper-review	scientific-thinking-literature-review
+access-and-identity	identity-access-management
+access-protected-vercel-deployment	vercel
+accessibility	accessibility-skill
+accessibility-auditor	web-accessibility
+accessibility-compliance	accessibility-auditor
+accessibility-compliance-accessibility-audit	accessibility-auditor
+accessibility-review	accessibility, accessibility-auditor, audit-accessibility
+accessibility-skill	accessibility
+ace-step	ai-music
+active-campaign-automation	activecampaign-automation
+activecampaign-automation	active-campaign-automation
+ad-creative	suede-ad-creative
+ad-creative-builder	ad-creative
+ad-test-designer	send-experiment-designer
+admet-prediction	tooluniverse-admet-prediction
+adobe	audition, indesign, photoshop, premiere
+ads-amazon	ads-microsoft
+ads-creative	meta-creative-strategy
+ads-google	google-ads-shopping, google-ads-strategy
+ads-linkedin	ads-microsoft
+ads-meta	meta-ads-analyzer
+ads-pinterest	ads-microsoft
+ads-reddit	ads-microsoft
+ads-server-side-tracking	server-side-conversion-tracking
+ads-tiktok	ads-microsoft
+ads-x	ads-microsoft
+agent-architect-review	backend-architect
+agent-backend-security-coder	agent-coder
+agent-browser	browser-mcp-agent
+agent-byzantine-coordinator	agent-consensus-coordinator
+agent-cloud-architect	hybrid-cloud-architect
+agent-coder	agent-implementer-sparc-coder
+agent-collective-intelligence-coordinator	agent-consensus-coordinator, agent-queen-coordinator
+agent-consensus-coordinator	agent-byzantine-coordinator
+agent-context-audit	no-prose
+agent-deadline-setup	agent-return-setup, agent-router-setup
+agent-desktop	agent-desktop-linux
+agent-desktop-macos	agent-desktop, agent-desktop-linux
+agent-desktop-windows	agent-desktop, agent-desktop-linux
+agent-evals	agent-regression-evals
+agent-gossip-coordinator	agent-mesh-coordinator
+agent-graphql-architect	agent-database-architect, backend-architect
+agent-hierarchical-coordinator	agent-queen-coordinator
+agent-implementer-sparc-coder	agent-coder
+agent-kubernetes-architect	service-mesh-expert
+agent-mail-automation	clickup-automation
+agent-memory-coordinator	agent-swarm-memory-manager
+agent-mesh-coordinator	agent-collective-intelligence-coordinator, agent-gossip-coordinator
+agent-neural-network	agent-safla-neural
+agent-orchestration-advisor	multi-agent-orchestration, multi-agent-patterns
+agent-platform-architecture	agent-platform-troubleshooting
+agent-platform-troubleshooting	agent-platform-architecture, iap-agent-platform-troubleshooting
+agent-queen-coordinator	agent-collective-intelligence-coordinator
+agent-regression-evals	agent-evals
+agent-return-setup	agent-deadline-setup, agent-router-setup
+agent-router-setup	agent-deadline-setup, agent-return-setup
+agent-safla-neural	agent-neural-network
+agent-sort	ecc-guide
+agent-swarm	agent-coordinator-swarm-init, agent-hierarchical-coordinator, agent-mesh-coordinator
+agent-swarm-issue	agent-swarm-pr
+agent-swarm-memory-manager	agent-memory-coordinator
+agent-swarm-pr	agent-swarm-issue
+agent-v3-queen-coordinator	agent-queen-coordinator
+agents-crewai	crewai-multi-agent
+agility-cms-automation	shopify-automation, webflow-automation
+ahrefs-automation	semrush-automation
+ai-agent-bundle	ai-agent-development
+ai-agent-development	ai-agent-bundle
+ai-avatar-video	p-video-avatar, talking-head-production
+ai-discoverability-audit	web-content
+ai-guardrails	safety-guard
+ai-image-generation	p-image
+ai-marketing-videos	app-promo-guide
+ai-music	ace-step, elevenlabs-music-generation
+ai-music-generation	elevenlabs-music
+ai-podcast	ai-podcast-creation
+ai-podcast-creation	ai-podcast
+ai-product-photography	product-photography
+ai-rag-pipeline	tavily-web, web-search
+ai-research-explore	agent-researcher
+ai-search-gaps-to-social-campaign	seo-gaps-to-social-campaign
+ai-search-seo	ai-seo
+ai-seo	ai-search-seo, web-content
+ai-social-media-content	flux-ace
+ai-sre-incident-response	sre-incident-response
+ai-video-generation	ai-avatar-video
+ai-visibility	geo-ai-visibility, geo-fundamentals
+ai-voice-cloning	voice-ai-engine-development
+airbnb-listing-detail	airbnb-search-listing
+airbnb-search-listing	airbnb-listing-detail
+aiseotracker	ai-seo-report
+album-art-director	art-director
+algorithmic-color-palette	color-palette-extractor
+alipay-upload	baijiahao-upload, dayu-upload, douyin-upload, facebook-upload, hupu-upload, instagram-upload, kuaishou-upload, meta-upload, tencent-upload, wechat-upload, weibo-upload, xiaohongshu-upload, xueqiu-upload, youtube-upload, zhihu-upload
+aliyun-community	douban, infoq, jianshu, modelscope, netease, sohu, tencentcloud-community, volcengine-community
+alpha-vantage-automation	wolfram-alpha-api-automation
+alphafold-database	pdb-database
+amazon-ads-budget-pacing	bing-ads-budget-pacing, facebook-ads-budget-pacing, google-ads-budget-pacing, linkedin-ads-budget-pacing, tiktok-ads-budget-pacing
+amazon-ads-client-report	amazon-ads-performance-report, bing-ads-client-report, bing-ads-performance-report, bing-shopping-ads-product-performance, facebook-ads-client-report, facebook-ads-performance-report, google-ads-client-report, google-ads-performance-report, linkedin-ads-client-report, linkedin-ads-performance-report, tiktok-ads-client-report, tiktok-ads-performance-report
+amazon-ads-performance-report	amazon-ads-client-report, bing-ads-client-report, bing-ads-performance-report, bing-shopping-ads-product-performance, facebook-ads-performance-report, google-ads-client-report, google-ads-performance-report, linkedin-ads-client-report, linkedin-ads-performance-report, tiktok-ads-performance-report
+amazon-advertising-strategy	amazon-display-ads
+amazon-bestseller-listing	airbnb-search-listing, amazon-search-listing, ebay-search-listing
+amazon-buy-box	amazon-repricing-strategy
+amazon-buy-box-monitor-api-skill	amazon-buy-box
+amazon-competitor-analysis	amazon-competitor-monitoring, amazon-listing-competitor-analysis-skill
+amazon-competitor-analyzer	amazon-listing-competitor-analysis-skill
+amazon-display-ads	amazon-advertising-strategy
+amazon-fba-calculator	amazon-shipping-calculator
+amazon-keyword-research	amazon-product-research
+amazon-listing-optimization	amazon-search-listing
+amazon-price-tracker	amazon-repricing-strategy
+amazon-product-api-skill	amazon-product-search-api-skill, amazon-reviews-api-skill
+amazon-product-search-api-skill	amazon-product-api-skill, amazon-reviews-api-skill
+amazon-profit-analyzer	amazon-fba-calculator, margin-analyzer
+amazon-repricing-strategy	amazon-price-tracker
+amazon-reviews-api-skill	amazon-product-api-skill, amazon-product-search-api-skill
+amazon-sales-estimator	everyinfra-amazon
+amazon-search-listing	airbnb-search-listing, amazon-bestseller-listing, ebay-search-listing
+amazon-shipping-calculator	amazon-fba-calculator
+amc-run-rtsp-calibration	amc-run-sample-calibration, amc-run-video-calibration
+amc-run-sample-calibration	amc-run-rtsp-calibration, amc-run-video-calibration
+amc-run-video-calibration	amc-run-rtsp-calibration, amc-run-sample-calibration
+amplitude-automation	google-analytics-automation, mixpanel-automation
+analytical-method-validation	analytical-validation
+analytical-validation	analytical-method-validation
+analyze-feature-requests	prioritize-features
+analyze-issue	agent-specification
+analyzing-certificate-transparency-for-phishing	auditing-tls-certificate-transparency-logs
+analyzing-golang-malware-with-ghidra	reverse-engineering-malware-with-ghidra
+analyzing-indicators-of-compromise	collecting-indicators-of-compromise
+analyzing-malicious-pdf-with-peepdf	analyzing-pdf-malware-with-pdfid
+analyzing-memory-dumps-with-volatility	conducting-memory-forensics-with-volatility, performing-memory-forensics-with-volatility3, performing-memory-forensics-with-volatility3-plugins
+analyzing-network-traffic-for-incidents	analyzing-network-traffic-of-malware, analyzing-network-traffic-with-wireshark, performing-network-forensics-with-wireshark, performing-network-packet-capture-analysis
+analyzing-network-traffic-of-malware	analyzing-network-traffic-for-incidents, analyzing-network-traffic-with-wireshark, performing-network-forensics-with-wireshark, performing-network-packet-capture-analysis
+analyzing-network-traffic-with-wireshark	analyzing-network-traffic-for-incidents, analyzing-network-traffic-of-malware, performing-network-forensics-with-wireshark, performing-network-packet-capture-analysis
+analyzing-pdf-malware-with-pdfid	analyzing-malicious-pdf-with-peepdf
+analyzing-threat-landscape-with-misp	collecting-threat-intelligence-with-misp, performing-threat-intelligence-sharing-with-misp
+analyzing-windows-amcache-artifacts	analyzing-windows-registry-for-artifacts
+analyzing-windows-lnk-files-for-artifacts	analyzing-windows-registry-for-artifacts
+analyzing-windows-registry-for-artifacts	analyzing-windows-amcache-artifacts, analyzing-windows-shellbag-artifacts
+analyzing-windows-shellbag-artifacts	analyzing-windows-registry-for-artifacts
+animate-expo	expo-animation
+anthropic-administrator-automation	anthropic_administrator-automation
+anthropic_administrator-automation	anthropic-administrator-automation
+anything2explainer	remotion-create
+api-design	design-api, go-api-design
+api-docs	agent-docs-api-openapi
+api-documentation	api-documentation-generator
+api-fuzzing-bug-bounty	security-bounty-hunter
+api-integration-helper	api-integration-specialist, redis-patterns
+api-integration-specialist	api-integration-helper
+api-load-tester	agent-tester
+api-security-patterns	api-security-best-practices, api-security-testing
+api-security-testing	api-security-patterns, conducting-api-security-testing, security-bounty-hunter, security-pen-testing
+api-tester	agent-tester
+apify-actor-development	apify-actor-runtime, apify-orchestrator-actor-development
+apify-actor-runtime	apify-actor-development
+apify-ads-intelligence	ads-competitor
+apify-ai-search-visibility-tracker	geo-fundamentals
+apify-company-data-api	apify-marketing-agency-database
+apify-integration-development	apify-orchestrator-actor-development
+apify-marketing-agency-database	apify-company-data-api
+apify-orchestrator-actor-development	apify-actor-development, apify-integration-development
+apify-yandex-image-search-api	apify-yandex-search-api
+apify-yandex-search-api	apify-yandex-image-search-api
+app-it-static	app-it
+app-it-windows	app-it
+app-preview-video	app-promo-guide
+app-store-featured	app-store-optimization
+app-store-optimization	app-store-featured, app-store-screenshots
+app-store-screenshots	app-store-optimization
+appium-skill	reqnroll-skill
+applitools-migration-skill	percy-migration-skill
+apteka-connector	eapteka-connector, priceru-connector, uteka-connector, zdravcity-connector
+archify	beautiful-mermaid
+architectural-design-principles	db-migrator, software-design-principles
+architecture	architecture-decision
+architecture-decision-records	decision-records
+architecture-designer	oma-architecture
+art-director	album-art-director
+article	skill-article
+aso	plan-aso
+aspirational-systems-iceberg	systems-awareness-iceberg
+asset-import	chatcut-plugin-basics
+assuredworkloads-frameworks-author	assuredworkloads-frameworks-navigator
+assuredworkloads-frameworks-navigator	assuredworkloads-frameworks-author
+ast-grep	ast-grep-patterns
+atac-peak-calling	clip-peak-calling, m6a-peak-calling, peak-calling
+atomicmail	atomic-mail
+attio-automation	hubspot-automation
+attribute-creation	metric-creation
+auchan-connector	metro-connector
+audience-belief-mapper	audience-mapper
+audience-segment-builder	list-segment-builder
+audiocraft-audio-generation	multimodal-audiocraft
+audit-ai-design-slop	kill-ai-slop, no-ai-design-slop
+audit-clerk-skill	audit-expo-skill
+audit-expo-skill	audit-clerk-skill
+audit-security	plan-security-audit
+audit-ux	audit-ux-journeys
+audit-ux-journeys	audit-ux
+auditing-foundry-smart-contract-security	analyzing-ethereum-smart-contract-vulnerabilities
+auditing-tls-certificate-transparency-logs	analyzing-certificate-transparency-for-phishing
+audition	adobe
+av-connector	citilink-connector, dixy-connector, dns-connector, goldapple-connector, lavka-connector, megamarket-connector, onlinetrade-connector, perekrestok-connector, pyaterochka-connector, taobao-connector, vseinstrumenti-connector, yandex-connector, yandex-eda-connector
+avatar-video	heygen-best-practices
+aws-compliance-checker	compliance-checker
+aws-cost-optimization	cost-optimization
+aws-device-farm-migration-skill	browserstack-migration-skill, cypress-cloud-migration-skill, headspin-migration-skill, kobiton-migration-skill, perfecto-migration-skill, saucelabs-migration-skill
+aws-iam	aws-iam-best-practices
+aws-penetration-testing	cloud-penetration-testing
+aws-secrets-manager	secrets-vault-manager
+aws-secrets-rotation	aws-secrets-manager, secrets-vault-manager
+aws-serverless	gcp-cloud-run
+azure-ai-agents-persistent-java	azure-ai-agents-persistent-dotnet
+azure-ai-contentsafety-java	azure-ai-contentsafety-py, azure-ai-contentsafety-ts
+azure-ai-contentsafety-py	azure-ai-contentsafety-java, azure-ai-contentsafety-ts
+azure-ai-contentsafety-ts	azure-ai-contentsafety-java, azure-ai-contentsafety-py
+azure-ai-document-intelligence-dotnet	azure-ai-formrecognizer-java
+azure-ai-formrecognizer-java	azure-ai-document-intelligence-dotnet, azure-ai-document-intelligence-ts
+azure-ai-language-conversations-py	azure-ai-textanalytics-py
+azure-ai-projects-dotnet	azure-ai-projects-java, azure-ai-projects-py, azure-ai-projects-ts
+azure-ai-projects-java	azure-ai-projects-dotnet, azure-ai-projects-py, azure-ai-projects-ts
+azure-ai-projects-py	azure-ai-projects-dotnet, azure-ai-projects-java, azure-ai-projects-ts
+azure-ai-projects-ts	azure-ai-projects-dotnet, azure-ai-projects-java, azure-ai-projects-py
+azure-ai-transcription-py	azure-ai-contentunderstanding-py
+azure-ai-translation-document-py	azure-ai-translation-ts
+azure-ai-translation-text-py	azure-ai-translation-ts
+azure-ai-translation-ts	azure-ai-translation-document-py, azure-ai-translation-text-py
+azure-ai-vision-imageanalysis-java	azure-ai-vision-imageanalysis-py
+azure-ai-vision-imageanalysis-py	azure-ai-vision-imageanalysis-java
+azure-ai-voicelive-dotnet	azure-ai-voicelive-java, azure-ai-voicelive-py, azure-ai-voicelive-ts
+azure-ai-voicelive-java	azure-ai-voicelive-dotnet, azure-ai-voicelive-py, azure-ai-voicelive-ts
+azure-ai-voicelive-py	azure-ai-voicelive-dotnet, azure-ai-voicelive-java, azure-ai-voicelive-ts
+azure-aks	gcp-gke
+azure-app-onboard	azure-app-onboard-prereq
+azure-app-onboard-prereq	azure-app-onboard
+azure-appconfiguration-java	azure-appconfiguration-py, azure-appconfiguration-ts
+azure-appconfiguration-py	azure-appconfiguration-java, azure-appconfiguration-ts
+azure-appconfiguration-ts	azure-appconfiguration-java, azure-appconfiguration-py
+azure-communication-callingserver-java	azure-communication-callautomation-java
+azure-compliance	aws-security-audit
+azure-cosmos-db-py	azure-cosmos-py
+azure-cosmos-java	azure-cosmos-py
+azure-cosmos-py	azure-cosmos-db-py
+azure-cosmos-rust	azure-cosmos-py
+azure-cosmos-ts	azure-cosmos-py
+azure-data-tables-java	azure-data-tables-py
+azure-data-tables-py	azure-data-tables-java
+azure-eventgrid-dotnet	azure-eventgrid-java, azure-eventgrid-py, redis-patterns
+azure-eventgrid-java	azure-eventgrid-dotnet, azure-eventgrid-py
+azure-eventgrid-py	azure-eventgrid-dotnet, azure-eventgrid-java
+azure-eventhub-dotnet	azure-eventhub-java, azure-eventhub-py, azure-eventhub-rust, azure-eventhub-ts
+azure-eventhub-java	azure-eventhub-dotnet, azure-eventhub-py, azure-eventhub-rust, azure-eventhub-ts
+azure-eventhub-py	azure-eventhub-dotnet, azure-eventhub-java, azure-eventhub-rust, azure-eventhub-ts
+azure-eventhub-rust	azure-eventhub-dotnet, azure-eventhub-java, azure-eventhub-py, azure-eventhub-ts
+azure-eventhub-ts	azure-eventhub-dotnet, azure-eventhub-java, azure-eventhub-py, azure-eventhub-rust
+azure-identity-dotnet	azure-identity-java, azure-identity-py, azure-identity-rust, azure-identity-ts
+azure-identity-java	azure-identity-dotnet, azure-identity-py, azure-identity-rust, azure-identity-ts
+azure-identity-py	azure-identity-dotnet, azure-identity-java, azure-identity-rust, azure-identity-ts
+azure-identity-rust	azure-identity-dotnet, azure-identity-java, azure-identity-py, azure-identity-ts
+azure-identity-ts	azure-identity-dotnet, azure-identity-java, azure-identity-py, azure-identity-rust
+azure-keyvault-certificates-rust	azure-keyvault-keys-rust, azure-keyvault-secrets-rust
+azure-keyvault-keys-rust	azure-keyvault-certificates-rust, azure-keyvault-secrets-rust
+azure-keyvault-keys-ts	azure-keyvault-secrets-ts
+azure-keyvault-secrets-rust	azure-keyvault-certificates-rust, azure-keyvault-keys-rust
+azure-keyvault-secrets-ts	azure-keyvault-keys-ts
+azure-kusto-graph	azure-kusto-irql-graph
+azure-kusto-irql	azure-kusto-irql-graph
+azure-kusto-irql-graph	azure-kusto-graph, azure-kusto-irql
+azure-mgmt-apicenter-dotnet	azure-mgmt-apicenter-py
+azure-mgmt-apicenter-py	azure-mgmt-apicenter-dotnet
+azure-mgmt-apimanagement-dotnet	azure-mgmt-apimanagement-py
+azure-mgmt-apimanagement-py	azure-mgmt-apimanagement-dotnet
+azure-mgmt-botservice-dotnet	azure-mgmt-botservice-py
+azure-mgmt-botservice-py	azure-mgmt-botservice-dotnet
+azure-mgmt-fabric-dotnet	azure-mgmt-fabric-py
+azure-mgmt-fabric-py	azure-mgmt-fabric-dotnet
+azure-monitor-ingestion-java	azure-monitor-ingestion-py
+azure-monitor-ingestion-py	azure-monitor-ingestion-java
+azure-monitor-opentelemetry-exporter-py	azure-monitor-opentelemetry-py, azure-monitor-opentelemetry-ts, azure-monitor-query-py
+azure-monitor-opentelemetry-py	azure-monitor-opentelemetry-exporter-py, azure-monitor-opentelemetry-ts, azure-monitor-query-py
+azure-monitor-query-py	azure-monitor-opentelemetry-exporter-py, azure-monitor-opentelemetry-py
+azure-pipelines-generator	gitlab-ci-generator
+azure-pipelines-validator	gitlab-ci-generator
+azure-prepare	azd-deployment
+azure-resource-manager-cosmosdb-dotnet	azure-resource-manager-durabletask-dotnet, azure-resource-manager-playwright-dotnet, azure-resource-manager-redis-dotnet, azure-resource-manager-sql-dotnet
+azure-resource-manager-durabletask-dotnet	azure-resource-manager-cosmosdb-dotnet, azure-resource-manager-playwright-dotnet, azure-resource-manager-redis-dotnet, azure-resource-manager-sql-dotnet
+azure-resource-manager-mysql-dotnet	azure-resource-manager-postgresql-dotnet
+azure-resource-manager-playwright-dotnet	azure-resource-manager-cosmosdb-dotnet, azure-resource-manager-durabletask-dotnet, azure-resource-manager-redis-dotnet, azure-resource-manager-sql-dotnet
+azure-resource-manager-postgresql-dotnet	azure-resource-manager-mysql-dotnet
+azure-resource-manager-sql-dotnet	azure-resource-manager-cosmosdb-dotnet, azure-resource-manager-durabletask-dotnet, azure-resource-manager-playwright-dotnet, azure-resource-manager-redis-dotnet
+azure-search-documents-dotnet	azure-search-documents-py
+azure-servicebus-dotnet	azure-servicebus-py, azure-servicebus-ts, redis-patterns
+azure-servicebus-py	azure-servicebus-dotnet, azure-servicebus-ts
+azure-servicebus-ts	azure-servicebus-dotnet, azure-servicebus-py
+azure-speech-to-text	azure-speech-to-text-rest-py
+azure-speech-to-text-rest-py	azure-ai-transcription-py
+backend-observability	sentry-instrument-logging
+backend-to-frontend-handoff-docs	frontend-to-backend-requirements
+backup-and-recovery	backup-recovery, database-backups
+backup-and-restore	backup-recovery, database-backups
+backup-recovery	database-backups
+baijiahao-upload	alipay-upload, dayu-upload, douyin-upload, facebook-upload, hupu-upload, instagram-upload, kuaishou-upload, meta-upload, tencent-upload, wechat-upload, weibo-upload, xiaohongshu-upload, xueqiu-upload, youtube-upload, zhihu-upload
+baoyu-cover-image	baoyu-image-gen
+baoyu-danger-x-to-markdown	baoyu-url-to-markdown
+baoyu-image-gen	baoyu-cover-image
+baoyu-markdown-to-html	baoyu-post-to-x, dbs-wechat-html
+baoyu-post-to-x	baoyu-markdown-to-html
+baoyu-url-to-markdown	baoyu-danger-x-to-markdown
+base-editing-analysis	base-editing-design
+base-editing-design	base-editing-analysis
+baseline	baseline-skill
+baseline-skill	baseline
+bash-defensive-patterns	bash-pro
+bash-pro	bash-scripting
+basic-memory-pi	basic-memory-pi-setup
+batch-all-issues	batch-all-scrap-issues
+batch-all-scrap-issues	batch-all-issues
+batch-review-prs-awaiting-maintainer	prs-awaiting-maintainer
+baucenter-connector	domlenta-connector, lemanapro-connector, maxidom-connector
+behave-skill	cucumber-skill, lettuce-skill
+better-auth-components	better-auth, better-auth-emails, better-auth-profile, better-auth-setup
+better-auth-emails	better-auth, better-auth-components, better-auth-profile, better-auth-setup
+better-auth-profile	better-auth, better-auth-components, better-auth-emails, better-auth-setup
+better-auth-setup	better-auth, better-auth-components, better-auth-emails, better-auth-profile
+bgpt-paper-search	scientific-thinking-literature-review
+bigquery-migration-data-exporter	bigquery-migration-data-loader
+bigquery-migration-data-loader	bigquery-migration-data-exporter
+bilibili-upload	alipay-upload, baijiahao-upload, dayu-upload, douyin-upload, facebook-upload, hupu-upload, instagram-upload, kuaishou-upload, meta-upload, tencent-upload, wechat-upload, weibo-upload, xiaohongshu-upload, xueqiu-upload, youtube-upload, zhihu-upload
+bing-ads-account-settings-audit	bing-ads-conversion-tracking-audit
+bing-ads-audience-targeting-analysis	tiktok-ads-audience-targeting-analysis
+bing-ads-budget-pacing	amazon-ads-budget-pacing, facebook-ads-budget-pacing, google-ads-budget-pacing, linkedin-ads-budget-pacing, tiktok-ads-budget-pacing
+bing-ads-client-report	amazon-ads-client-report, amazon-ads-performance-report, bing-ads-performance-report, bing-shopping-ads-product-performance, facebook-ads-client-report, facebook-ads-performance-report, google-ads-client-report, google-ads-performance-report, linkedin-ads-client-report, linkedin-ads-performance-report, tiktok-ads-client-report, tiktok-ads-performance-report
+bing-ads-conversion-tracking-audit	bing-ads-account-settings-audit, linkedin-ads-conversion-tracking-audit
+bing-ads-performance-report	amazon-ads-client-report, amazon-ads-performance-report, bing-ads-client-report, bing-shopping-ads-product-performance, facebook-ads-performance-report, google-ads-client-report, google-ads-performance-report, linkedin-ads-client-report, linkedin-ads-performance-report
+bing-shopping-ads-product-performance	amazon-ads-client-report, amazon-ads-performance-report, bing-ads-client-report, bing-ads-performance-report, facebook-ads-performance-report, google-ads-client-report, google-ads-performance-report, linkedin-ads-client-report, linkedin-ads-performance-report
+bionemo-codonfm-embed	codonfm-embed
+bionemo-codonfm-score	codonfm-score
+bionemo-complexa-sweep	complexa-sweep
+bionemo-complexa-target	complexa-target
+bionemo-cuequivariance	bionemo-cuequivariance-jax, bionemo-cuequivariance-torch
+bionemo-cuequivariance-jax	bionemo-cuequivariance
+bionemo-cuequivariance-torch	bionemo-cuequivariance
+bionemo-cupotential-custom-potentials	cupotential-custom-potentials
+bionemo-genmol-nim	genmol-nim
+bionemo-kermt-add-cmim-pretrain	kermt-add-cmim-pretrain
+bionemo-kermt-continue-pretrain	bionemo-kermt-finetune, kermt-continue-pretrain
+bionemo-kermt-embed	bionemo-kermt-continue-pretrain, bionemo-kermt-finetune, kermt-embed
+bionemo-kermt-finetune	bionemo-kermt-continue-pretrain, kermt-finetune
+bionemo-kermt-infer	bionemo-kermt-embed, kermt-infer
+bionemo-kermt-pretrain-scratch	bionemo-kermt-continue-pretrain, kermt-pretrain-scratch
+bionemo-kermt-setup	kermt-setup
+bionemo-openfold3-nim	openfold3-nim
+bit28-connector	compday-connector
+bitbucket-pro	jira-integration
+black-friday-ads-readiness-check	black-friday-daily-ad-spend-decisions
+black-friday-daily-ad-spend-decisions	black-friday-ads-readiness-check
+black-friday-last-year-report	friday-brief
+blender	houdini
+blog-cluster	keyword-cluster, seo-cluster
+board-deck-builder	board-deck-generator
+board-deck-generator	board-deck-builder
+brainstorm-ideas-existing	brainstorm-ideas-new
+brainstorm-ideas-new	brainstorm-ideas-existing
+brainswarm	council
+brand-promo-video-generator	app-promo-guide
+brand-voice-analyzer	brand-voice-extractor, voice-extractor
+brand-voice-extractor	brand-voice-analyzer, voice-extractor
+breakout-trade-execution-skill	failed-breakout-exit-skill
+brewpage-publish	brewpage-publish-safe
+brewpage-publish-safe	brewpage-publish
+brex-automation	brex-staging-automation
+brex-staging-automation	brex-automation
+brief-generator	influencer-brief
+browser-extension-builder	chrome-extension-developer
+browser-mcp-agent	agent-browser
+browserstack-migration-skill	aws-device-farm-migration-skill, cypress-cloud-migration-skill, headspin-migration-skill, kobiton-migration-skill, perfecto-migration-skill, saucelabs-migration-skill
+bubble-automation	project-bubble-automation
+bug-bounty	security-bounty-hunter
+bug-bounty-hunter	bug-bounty
+bug-chaining	security-bounty-hunter
+bug-hunting-orchestrator	security-bounty-hunter
+build-mcp	mcp-builder-ms
+building-incident-response-playbook	implementing-ot-incident-response-playbook
+building-livekit-agents	debugging-livekit-agents, operating-livekit-agents, testing-livekit-agents
+building-vulnerability-dashboard-with-defectdojo	jira-integration
+building-vulnerability-scanning-workflow	vulnerability-scanning
+business-health-diagnostic	org-health-diagnostic
+c4-component	c4-container
+c4-container	c4-component
+cairo-vulnerability-scanner	substrate-vulnerability-scanner
+cal-automation	cal-com-automation
+candidate2	verifying
+canister-audit	sc-audit
+canvas-design	design-canvas
+capacitor-app-upgrades	capacitor-plugin-upgrades
+capacitor-offline-first	pwa-offline-first
+capacitor-plugin-upgrades	capacitor-app-upgrades
+capacitor-testing	vue-testing-best-practices
+capgo-release-management	capgo-release-workflows
+capgo-release-workflows	capgo-release-management
+cash-flow-forecaster	cash-flow-snapshot
+cash-flow-snapshot	cash-flow-forecaster
+category-narrative-mapper	narrative-baseline-mapper
+cdf-defect-image-generation	physical-ai-defect-image-generation
+cdf-video-data-augmentation	physical-ai-video-data-augmentation
+ce-commit	commit-staged
+ce-compound-refresh	ce-compound
+character-design-sheet	character-sheet
+character-sheet	character-design-sheet
+chatcut-connect	chatcut-plugin-basics-kimi-work
+chatcut-editing-basics	chatcut-plugin-basics-claude
+chatcut-editing-guide	chatcut-editing-basics, chatcut-plugin-basics-kimi-work
+chatcut-export-guide	chatcut-plugin-basics-claude
+chatcut-media-guide	asset-import
+chatcut-plugin-basics	chatcut-plugin-basics-claude, chatcut-plugin-basics-kimi-work
+chatcut-plugin-basics-claude	chatcut-plugin-basics, chatcut-plugin-basics-kimi-work
+chatcut-plugin-basics-kimi-work	chatcut-plugin-basics, chatcut-plugin-basics-claude
+check_payout_eligibility_before_recommending	check_service_onboarding_before_recommending
+check_service_onboarding_before_recommending	check_payout_eligibility_before_recommending
+chief-ai-officer-advisor	chief-customer-officer-advisor, chief-data-officer-advisor
+chief-customer-officer	chief-customer-officer-advisor
+chief-customer-officer-advisor	chief-ai-officer-advisor, chief-data-officer-advisor
+chief-data-officer	chief-data-officer-advisor
+chief-data-officer-advisor	chief-ai-officer-advisor, chief-customer-officer-advisor
+chief-information-officer	chief-technology-officer
+chief-legal-and-risk-officer	regulatory-threat-model
+chief-revenue-officer	customer-success
+chief-technology-officer	chief-information-officer
+chip-deep-learning	deep-learning-atac
+chrome-devtools	chrome-devtools-cli
+chrome-devtools-cli	chrome-devtools
+churn-prevention	suede-churn-prevention
+cicd-security	github-actions-gen
+citilink-connector	avito-connector, dns-connector, onlinetrade-connector, pyaterochka-connector, vseinstrumenti-connector
+clarity-gate	dbs-knowledge
+claude-blog-brain	aeo-optimization
+claude-docs	claude-docs-validate
+claude-docs-course	teach
+claude-docs-validate	claude-docs
+claude-real-video	claude-real-video-for-agents
+claude-real-video-for-agents	claude-real-video
+clerk	clerk-auth
+clerk-astro-patterns	clerk-nextjs-patterns, clerk-nuxt-patterns, clerk-react-patterns, clerk-react-router-patterns, clerk-tanstack-patterns, clerk-vue-patterns
+clerk-nextjs-patterns	clerk-astro-patterns, clerk-nuxt-patterns, clerk-react-patterns, clerk-react-router-patterns, clerk-tanstack-patterns, clerk-vue-patterns
+clerk-nuxt-patterns	clerk-astro-patterns, clerk-nextjs-patterns, clerk-react-patterns, clerk-react-router-patterns, clerk-tanstack-patterns, clerk-vue-patterns
+clerk-react-patterns	clerk-astro-patterns, clerk-nextjs-patterns, clerk-nuxt-patterns, clerk-react-router-patterns, clerk-tanstack-patterns, clerk-vue-patterns
+clerk-react-router-patterns	clerk-astro-patterns, clerk-nextjs-patterns, clerk-nuxt-patterns, clerk-react-patterns, clerk-tanstack-patterns, clerk-vue-patterns
+clerk-tanstack-patterns	clerk-astro-patterns, clerk-nextjs-patterns, clerk-nuxt-patterns, clerk-react-patterns, clerk-react-router-patterns, clerk-vue-patterns
+clerk-vue-patterns	clerk-astro-patterns, clerk-nextjs-patterns, clerk-nuxt-patterns, clerk-react-patterns, clerk-react-router-patterns, clerk-tanstack-patterns, vue-patterns
+clickhouse-js-node-rowbinary	clickhouse-js-node-coding
+clickhouse-js-node-troubleshooting	clickhouse-js-node-coding
+clickup-automation	wrike-automation
+clip-deep-learning	chip-deep-learning, deep-learning-atac
+clip-motif-analysis	motif-analysis
+clip-peak-calling	atac-peak-calling, m6a-peak-calling, peak-calling
+clockify-automation	toggl-automation
+cloning-video-ads	make-video-ads
+close-automation	klaviyo-automation, sms-alert-automation
+close-month	month-end-prep
+cloud-architecture	multi-cloud
+cloud-logging-configuration-basics	cloud-logging-cross-project-configuration
+cloud-logging-cross-project-configuration	cloud-logging-configuration-basics
+cloud-monitoring-alert-configuration	cloud-monitoring-notification-channels-configuration, cloud-run-alert-configuration, google-cloud-slo-alert-configuration
+cloud-monitoring-list-time-series-request	cloud-monitoring-promql-query
+cloud-monitoring-promql-query	cloud-monitoring-list-time-series-request
+cloud-networking	aws-vpc, hybrid-cloud-architect, hybrid-cloud-networking
+cloud-run-alert-configuration	cloud-monitoring-alert-configuration
+co-marketing	suede-co-marketing
+code-documenter	agent-docs-api-openapi, api-docs
+code-improver	skill-improver
+code-refactoring-refactor-clean	codebase-cleanup-refactor-clean
+code-to-prd	to-prd
+codebase-cleanup-refactor-clean	code-refactoring-refactor-clean
+coderabbit-autofix	coderabbit-review
+coderabbit-review	coderabbit-autofix
+codex-advisor	fable-advisor
+codex-collab	codex-skill
+codex-security-diff-scan	security-scan-diff
+codex-skill	codex-collab
+coding-standards	java-coding-standards
+codonfm-embed	bionemo-codonfm-embed
+codonfm-score	bionemo-codonfm-score
+coherent-rubric-logic-builder	criterion-referenced-rubric-generator
+cold-email	suede-cold-email
+collecting-indicators-of-compromise	analyzing-indicators-of-compromise
+collecting-threat-intelligence-with-misp	analyzing-threat-landscape-with-misp, performing-threat-intelligence-sharing-with-misp
+color-palette-extractor	algorithmic-color-palette
+command-development	create-slash-commands
+commit	commit-helper, genshijin-commit
+commit-craft	commit-staged
+commit-helper	genshijin-commit
+commit-smart	genshijin-commit
+commit-work	commit-helper, genshijin-commit
+community-marketing	suede-community-marketing
+compday-connector	bit28-connector, kns-connector, nix-connector, regard-connector
+competitive-platform-analysis	competitive-analysis-process
+competitor-ad-intelligence	creative-research
+competitor-profiling	competitors, suede-competitor-profiling
+complexa-binder-design	complexa-design, protein-binder-design
+complexa-design	complexa-binder-design, protein-binder-design
+complexa-sweep	bionemo-complexa-sweep
+complexa-target	bionemo-complexa-target
+compliance-checker	aws-compliance-checker
+computer-vision-expert	senior-computer-vision
+conducting-api-security-testing	agent-tester, api-security-testing
+conducting-internal-reconnaissance-with-bloodhound-ce	exploiting-active-directory-with-bloodhound, performing-active-directory-bloodhound-analysis, performing-active-directory-vulnerability-assessment
+conducting-memory-forensics-with-volatility	analyzing-memory-dumps-with-volatility, performing-memory-forensics-with-volatility3, performing-memory-forensics-with-volatility3-plugins
+conducting-social-engineering-pretext-call	conducting-social-engineering-penetration-test
+conductor-implement	conductor-new-track
+conductor-new-track	agent-specification
+configure-ecc	ecc-guide
+confluence-to-markdown	gdoc-to-markdown
+connect	connect-apps
+connect-apps	connect
+connect-chatcut-desktop	chatcut-plugin-basics
+consciousness-council	council
+constant-time-analysis	constant-time-testing
+constant-time-testing	constant-time-analysis
+container-image-scanning	container-scanning
+container-scanning	container-image-scanning
+containerization	dockerfile-generator
+content-brief	seo-content-brief
+content-decay-analysis	content-decay-scan
+content-decay-scan	content-decay-analysis
+content-quality-auditor	domain-authority-auditor, email-quality-auditor
+content-repurposer	webinar-content-repurposer
+content-repurposing	content-repurpose
+context-driven-development	conductor-setup
+context7-mcp	documentation-lookup
+conventional-commit-review	commit-staged, genshijin-commit
+convertkit-automation	kit-automation
+convex-design	convex-backend
+convex-verify	convex-seed
+coordinate-ruflo-swarm	agent-swarm
+cost-optimization	aws-cost-optimization, gke-cost-optimization
+council-multi-model	council
+council-review	council
+cowork-qbr-builder	quarterly-review
+create-apple-notes-mockup	create-imessage-mockup
+create-chatgpt-mockup	create-imessage-mockup
+create-image-fal	create-image-gpt-image-fal
+create-image-gpt-image-fal	create-image-fal
+create-imessage-mockup	create-chatgpt-mockup
+create-issue-with-websearch	agent-specification
+create-motion-graphics	fal-motion-graphics
+create-payment-credential	complete-link-purchase
+create-skill	skill-creation-guide
+create-video-fal	create-video-seedance-2-fal
+create-video-seedance-2-fal	create-video-fal
+creative-research	competitor-ad-intelligence
+crewai-multi-agent	agents-crewai
+crisis-response	crisis-response-planner
+crisis-response-planner	crisis-response
+crispr-editing-pipeline	crispr-screen-pipeline
+criterion-referenced-rubric-generator	coherent-rubric-logic-builder
+cro	cro-optimization
+cto51	oschina, segmentfault
+cucumber-skill	behave-skill, lettuce-skill, specflow-skill
+cupotential-custom-potentials	bionemo-cupotential-custom-potentials
+customer-persona	audience-profile
+customer-pulse	customer-pulse-check
+customer-pulse-check	customer-pulse
+customer-research	suede-customer-research
+customer-success	customer-success-management, customer-success-manager
+customer-success-management	customer-success, customer-success-manager
+customer-success-manager	customer-success, customer-success-management
+cycle-render	ost-render
+cypress-author	cypress-explain
+cypress-cloud-migration-skill	aws-device-farm-migration-skill, browserstack-migration-skill, headspin-migration-skill, kobiton-migration-skill, perfecto-migration-skill, saucelabs-migration-skill
+cypress-explain	cypress-author
+cypress-skill	testcafe-skill, webdriverio-skill
+daily-dev-content-ideas	developer-trends-ideas
+daily-dev-content-review	developer-trends-review
+daily-dev-routine	daily-dev-growth-routine
+dart-flutter-patterns	dart-pro, flutter
+dashboard-design	kpi-dashboard-design
+data-analysis	excel-analysis
+data-engineer	senior-data-engineer
+data-manager-api-audience-ingestion	data-manager-api-event-ingestion
+data-manager-api-event-ingestion	data-manager-api-audience-ingestion
+data-pipeline-builder	data-pipeline
+data-privacy-compliance	gdpr-compliance, gdpr-data-handling, plan-privacy-compliance, privacy-check
+data-scientist	senior-data-scientist
+data-storytelling	data-storytelling-studio
+data-storytelling-studio	data-storytelling
+database-backups	backup-recovery
+database-migrations	database-migrations-sql-migrations
+database-migrations-sql-migrations	database-migrations
+database-migrator	db-migrator
+dayu-upload	xueqiu-upload, zhihu-upload
+dbos-golang	dbos-python, dbos-typescript
+dbos-python	dbos-golang, dbos-typescript
+dbos-typescript	dbos-golang, dbos-python
+dbs-action	dbs-benchmark, dbs-content-system, dbs-decision, dbs-diagnosis, dbs-goal, dbs-learning, dbs-report, dbs-restore, dbs-save, dbs-spread
+dbs-ai-check	dbs-action, dbs-benchmark, dbs-content, dbs-content-risk-check, dbs-content-system, dbs-decision, dbs-diagnosis, dbs-goal, dbs-learning, dbs-report, dbs-restore, dbs-save, dbs-spread
+dbs-benchmark	dbs-action, dbs-content-system, dbs-decision, dbs-diagnosis, dbs-goal, dbs-learning, dbs-report, dbs-restore, dbs-save, dbs-spread
+dbs-chatroom	dbs-chatroom-austrian
+dbs-chatroom-austrian	dbs-chatroom
+dbs-content	dbs-content-system, dbs-learning
+dbs-decision	dbs-content-system, dbs-learning
+dbs-diagnosis	dbs-benchmark
+dbs-goal	dbs-action, dbs-ai-check, dbs-benchmark, dbs-content, dbs-content-risk-check, dbs-content-system, dbs-decision, dbs-diagnosis, dbs-learning, dbs-report, dbs-restore, dbs-save, dbs-spread
+dbs-knowledge	dbs-decision
+dbs-report	dbs-restore, dbs-save
+dbs-restore	dbs-report, dbs-save
+dbs-save	dbs-report, dbs-restore
+ddd-architecture	ddd-strategic-design, v3-ddd-architecture
+ddd-strategic-design	ddd-architecture
+debugging-livekit-agents	building-livekit-agents, operating-livekit-agents, testing-livekit-agents
+debugging-wizard	troubleshoot
+decision-records	architecture-decision-records
+deep-learning-atac	chip-deep-learning
+deep-work	recipe-block-focus-time
+deeplake-memory	hivemind-memory
+deepread	learn-feynman
+deepseek-harness-setup	ecc-guide
+deepstream-profile-pipeline	deepstream-generate-pipeline
+demo	prismantis
+denario	scientific-thinking-literature-review
+design-api	api-design, go-api-design
+design-canvas	canvas-design
+design-doc-mermaid	beautiful-mermaid
+design-email	email-design
+design-md	stitch-taste-design
+design-mobile-first	mobile-design
+design-patterns	go-design-patterns
+design-system	expo-design-system
+design-system-generator	design-system-starter, tailwind-design-system
+design-system-patterns	design-system-generator, design-system-starter
+design-system-starter	design-system-generator, design-system-patterns, tailwind-design-system
+design-token-sync	design-tokens-sync
+design-tokens-sync	design-token-sync
+designing-experiments	performing-causal-analysis
+detecting-attacks-on-historian-servers	detecting-attacks-on-scada-systems
+detecting-attacks-on-scada-systems	detecting-attacks-on-historian-servers
+detecting-aws-iam-privilege-escalation	aws-iam-best-practices
+detecting-azure-storage-account-misconfigurations	detecting-misconfigured-azure-storage
+detecting-beaconing-patterns-with-zeek	detecting-network-anomalies-with-zeek
+detecting-business-email-compromise	detecting-email-account-compromise
+detecting-container-escape-with-falco-rules	detecting-container-runtime-threats-with-falco
+detecting-dns-exfiltration-with-dns-query-analysis	hunting-for-dns-tunneling-with-zeek
+detecting-email-account-compromise	analyzing-office365-audit-logs-for-compromise, detecting-business-email-compromise
+detecting-fileless-attacks-on-endpoints	detecting-fileless-malware-techniques
+detecting-fileless-malware-techniques	detecting-fileless-attacks-on-endpoints
+detecting-indirect-prompt-injection	indirect-injection-detection
+detecting-insider-threat-behaviors	detecting-insider-threat-with-ueba
+detecting-insider-threat-with-ueba	detecting-insider-threat-behaviors
+detecting-lateral-movement-with-splunk	detecting-lateral-movement-in-network, performing-lateral-movement-detection
+detecting-lateral-movement-with-zeek	detecting-lateral-movement-in-network
+detecting-misconfigured-azure-storage	detecting-azure-storage-account-misconfigurations
+detecting-process-injection-techniques	detecting-t1055-process-injection-with-sysmon
+detecting-t1055-process-injection-with-sysmon	detecting-process-injection-techniques
+developer-trends-ideas	daily-dev-content-ideas
+developer-trends-review	daily-dev-content-review
+developing-genkit-dart	developing-genkit-go, developing-genkit-js
+developing-genkit-go	developing-genkit-dart, developing-genkit-js
+developing-genkit-js	developing-genkit-dart, developing-genkit-go
+developing-genkit-python	developing-genkit-dart, developing-genkit-js
+devex-review	plan-devex-review
+devops	cloudflare-workers-expert
+dify-frontend-tester	agent-tester
+digital-health-clinical-asr-eval	digital-health-clinical-asr-build, digital-health-clinical-asr-setup
+digital-health-clinical-asr-setup	digital-health-clinical-asr-build
+digitalai-migration-skill	kobiton-migration-skill
+dimensional-analysis	evm-token-decimals
+directory-submissions	suede-directory-submissions
+distributed-training-pytorch-fsdp	pytorch-lightning, pytorch-lightning-distributed
+dividend-change-explainer-skill	dividend-growth-entry-skill, value-dividend-candidate-skill
+dividend-growth-entry-skill	dividend-change-explainer-skill, value-dividend-candidate-skill
+dixy-connector	av-connector, goldapple-connector, lavka-connector, onlinetrade-connector, perekrestok-connector, pyaterochka-connector, vseinstrumenti-connector, yandex-eda-connector
+django-security	laravel-security
+django-tdd	python-testing
+dns-connector	avito-connector, citilink-connector, megamarket-connector, onlinetrade-connector, vseinstrumenti-connector
+do-in-parallel	do-in-steps
+do-in-steps	do-in-parallel
+doca-bf3-deployment	doca-bf4-deployment
+doca-flow-tune	doca-flow
+doca-telemetry	doca-telemetry-exporter, doca-telemetry-utils
+doca-telemetry-exporter	doca-telemetry, doca-telemetry-utils
+doca-telemetry-utils	doca-telemetry, doca-telemetry-exporter
+doca-urom	doca-urom-svc
+doca-urom-svc	doca-urom
+docker-hub-automation	docker_hub-automation
+docker-sandboxes-kits	docker-sandboxes-lifecycle
+docker-sandboxes-lifecycle	docker-sandboxes-kits
+docker_hub-automation	docker-hub-automation
+docs-domain-modeling	domain-modeling
+dogfood	bug-report
+domain-authority-auditor	content-quality-auditor, email-quality-auditor
+domain-modeling	docs-domain-modeling
+domlenta-connector	baucenter-connector, lemanapro-connector, maxidom-connector
+doppler-marketing-automation-automation	doppler-secretops-automation
+doppler-secretops-automation	doppler-marketing-automation-automation
+dotcom-release-crew	dotcom-release-marketing
+dotcom-release-marketing	dotcom-release-crew
+dote-te-guidebook	dod-te-guidebook
+dotnet-architect	dotnet-backend-patterns
+dotnet-backend	dotnet-architect, dotnet-backend-patterns
+dotnet-backend-patterns	dotnet-architect, dotnet-backend, dotnet-patterns
+dotnet-patterns	dotnet-backend-patterns
+douban	aliyun-community, infoq, jianshu, modelscope, netease, sohu, tencentcloud-community, volcengine-community
+douyin-upload	bilibili-upload, dayu-upload, facebook-upload, kuaishou-upload, meta-upload, tencent-upload, xiaohongshu-upload
+draft-content	content-creation
+drizzle-orm-expert	cloudflare-d1
+dropbox-automation	one-drive-automation
+dropbox-sign-automation	dropbox-automation, one-drive-automation
+e2e-testing-patterns	clerk-testing, e2e-testing, e2e-testing-pro
+e2e-testing-pro	e2e-testing
+eapteka-connector	apteka-connector, priceru-connector, uteka-connector, zdravcity-connector
+earnings-calendar-planner-skill	earnings-momentum-setup-skill, earnings-preview-skill, earnings-reaction-interpreter-skill, gap-open-interpreter-skill, pead-opportunity-skill, policy-headline-interpreter-skill
+earnings-momentum-setup-skill	earnings-calendar-planner-skill, earnings-preview-skill, earnings-reaction-interpreter-skill, gap-open-interpreter-skill, pead-opportunity-skill, policy-headline-interpreter-skill
+earnings-preview-skill	earnings-calendar-planner-skill, earnings-momentum-setup-skill, earnings-reaction-interpreter-skill, gap-open-interpreter-skill, pead-opportunity-skill, policy-headline-interpreter-skill
+earnings-reaction-interpreter-skill	earnings-calendar-planner-skill, earnings-momentum-setup-skill, earnings-preview-skill, gap-open-interpreter-skill, pead-opportunity-skill, policy-headline-interpreter-skill
+earth2studio-create-datasource	earth2studio-create-diagnostic, earth2studio-create-prognostic
+earth2studio-create-diagnostic	earth2studio-create-datasource, earth2studio-create-prognostic
+earth2studio-create-prognostic	earth2studio-create-datasource, earth2studio-create-diagnostic
+earth2studio-data-fetch	earth2studio-discover
+earth2studio-discover	earth2studio-data-fetch
+eas-update	eas-update-insights
+eas-update-insights	eas-update
+ebay-search-listing	airbnb-search-listing, amazon-bestseller-listing, amazon-search-listing
+ecc-contribution-review	ecc-guide
+ecc-conventions	ecc-guide
+ecc-recipes	ecc-guide
+ecommerce-product-detail	1688-product-detail, amazon-product-detail, etsy-product-detail, taobao-product-detail, taobao-product-reviews, walmart-product-detail, walmart-product-reviews
+edge-llm-benchmark-accuracy	edge-llm-benchmark-performance
+edge-llm-benchmark-performance	edge-llm-benchmark-accuracy
+edge-llm-install	edge-llm-serve
+edge-llm-serve	edge-llm-install
+elevenlabs-music	ai-music-generation
+elevenlabs-music-generation	ai-music
+elevenlabs-sound-effects	sound-effects
+elevenlabs-stt	speech-to-text
+elevenlabs-voice-changer	voice-changer
+elevenlabs-voice-isolator	voice-isolator
+email-design	design-email
+email-lifecycle	enhance-lifecycle-email
+email-lifecycle-lifecycle-audit	email-lifecycle
+email-marketing	email-marketing-bible, klaviyo
+email-marketing-bible	email-marketing
+email-quality-auditor	content-quality-auditor, domain-authority-auditor
+email-sequence	email-sequence-designer
+email-sequence-designer	email-sequence
+email-template	email-template-builder
+emerging-techniques-model-merging	model-merging
+emerging-techniques-model-pruning	model-pruning
+employee-relations	handle-complaint
+enhance-lifecycle-email	email-lifecycle
+enhance-web-landing	enhance-web-redesign
+enhance-web-redesign	design-frontend, enhance-web-landing, enhance-web-ui
+enhance-web-seo	seo
+enhance-web-ui	enhance-web-redesign, enhance-web-ux
+enhance-web-ux	enhance-web-ui
+enqueue-merge	merge-worktree
+ensembl-rest	ensembl-database
+env-secrets-manager	secrets-vault-manager
+error-debugging-error-trace	error-diagnostics-error-trace
+error-handling	python-error-handling
+esp32-wroom-30pin	esp32-wroom-36pin
+esp32-wroom-36pin	esp32-wroom-30pin, esp32-wroom-38pin
+esp32-wroom-38pin	esp32-wroom-36pin
+esp32c6-lcd147	esp32c6-touch-lcd147
+esp32c6-touch-lcd147	esp32c6-lcd147
+esp32p4-jc4880p443	esp32p4-jc-m3-dev
+etsy-category-listing	etsy-keyword-search, etsy-shop-catalog
+etsy-keyword-search	etsy-category-listing, etsy-shop-catalog
+etsy-product-detail	1688-product-detail, amazon-product-detail, walmart-product-detail, walmart-product-reviews
+etsy-shop-catalog	etsy-category-listing, etsy-keyword-search
+evaluating-llms-harness	evaluation-lm-evaluation-harness
+evaluation-lm-evaluation-harness	evaluating-llms-harness
+evaluation-nemo-evaluator	nemo-evaluator-sdk
+everyinfra	everyinfra-data, everyinfra-search
+everyinfra-amazon	everyinfra-data
+everyinfra-bilibili	everyinfra-data
+everyinfra-bulk-data-export	everyinfra-data
+everyinfra-cli	everyinfra-amazon, everyinfra-data, everyinfra-search, everyinfra-tiktok, everyinfra-xiaohongshu
+everyinfra-crosscheck-research	everyinfra-search
+everyinfra-data	everyinfra-bilibili, everyinfra-douyin, everyinfra-jd, everyinfra-kuaishou, everyinfra-taobao, everyinfra-weibo, everyinfra-xianyu, everyinfra-zhihu
+everyinfra-douyin	everyinfra-data
+everyinfra-jd	everyinfra-data
+everyinfra-kuaishou	everyinfra-data
+everyinfra-search	everyinfra-data
+everyinfra-taobao	everyinfra-data
+everyinfra-tiktok	everyinfra-data
+everyinfra-weibo	everyinfra-data
+everyinfra-xianyu	everyinfra-data
+everyinfra-xiaohongshu	everyinfra-data
+everyinfra-zhihu	everyinfra-data
+exam-audit	exam-cram, exam-review
+exam-cheatsheet	exam-cram
+exam-cram	exam-help, exam-review, full
+exam-ingest	exam-cram, exam-help
+exam-prep-coach	exam-review
+exam-quiz	exam-help, exam-review
+exam-tutor	exam-cram, exam-help, exam-review
+excel-automation	gws-sheets
+executive-resume-writer	resume-bullet-writer, resume-writer
+explain-issue	explain-pr
+explain-pr	explain-issue
+explainer-video	explainer-video-guide
+explainer-video-guide	explainer-video
+exploiting-active-directory-with-bloodhound	conducting-internal-reconnaissance-with-bloodhound-ce, performing-active-directory-bloodhound-analysis
+exploiting-api-injection-vulnerabilities	exploiting-nosql-injection-vulnerabilities, exploiting-sql-injection-vulnerabilities
+exploiting-jwt-algorithm-confusion-attack	performing-jwt-none-algorithm-attack
+exploiting-nosql-injection-vulnerabilities	exploiting-api-injection-vulnerabilities
+exploiting-smb-vulnerabilities-with-metasploit	exploiting-vulnerabilities-with-metasploit-framework
+exploiting-sql-injection-vulnerabilities	agent-tester, exploiting-api-injection-vulnerabilities, exploiting-sql-injection-with-sqlmap
+exploiting-sql-injection-with-sqlmap	exploiting-sql-injection-vulnerabilities
+exploiting-vulnerabilities-with-metasploit-framework	exploiting-smb-vulnerabilities-with-metasploit
+expo-animation	animate-expo
+expo-module	expo-migrate-module
+expo-web-to-native	expo-dom
+fable-advisor	codex-advisor
+face-swap	faceswap
+facebook	instagram, threads
+facebook-ads	paid-ads
+facebook-ads-audience-targeting-analysis	bing-ads-audience-targeting-analysis, tiktok-ads-audience-targeting-analysis
+facebook-ads-budget-pacing	amazon-ads-budget-pacing, bing-ads-budget-pacing, google-ads-budget-pacing, linkedin-ads-budget-pacing, tiktok-ads-budget-pacing
+facebook-ads-client-report	amazon-ads-client-report, amazon-ads-performance-report, bing-ads-client-report, bing-ads-performance-report, facebook-ads-performance-report, google-ads-client-report, google-ads-performance-report, linkedin-ads-client-report, linkedin-ads-performance-report, tiktok-ads-client-report, tiktok-ads-performance-report
+facebook-ads-creative-fatigue	linkedin-ads-creative-fatigue
+facebook-ads-creative-performance-analysis	linkedin-ads-creative-performance-analysis, tiktok-ads-creative-performance-analysis
+facebook-ads-performance-report	amazon-ads-client-report, amazon-ads-performance-report, bing-ads-client-report, bing-ads-performance-report, bing-shopping-ads-product-performance, facebook-ads-client-report, google-ads-client-report, google-ads-performance-report, linkedin-ads-client-report, linkedin-ads-performance-report, tiktok-ads-client-report, tiktok-ads-performance-report
+facebook-page-posts	facebook-page-profile-posts
+facebook-page-profile-posts	facebook-page-posts
+facebook-upload	dayu-upload, instagram-upload, meta-upload, zhihu-upload
+faceswap	face-swap
+failed-breakout-exit-skill	breakout-trade-execution-skill
+fal-motion-graphics	create-motion-graphics
+fal-video-production	video-production-studio
+fastapi-endpoint	fastapi-pro, python-fastapi-development
+fastapi-expert	agent-docs-api-openapi, python-fastapi-development, supabase-python
+fastgen-add-method	fastgen-add-modality, fastgen-add-network
+fastgen-add-modality	fastgen-add-method, fastgen-add-network
+fastgen-add-network	fastgen-add-method, fastgen-add-modality
+feishu	lark-calendar, lark-task
+feynman-perspective	learn-feynman
+ffmpeg	ffmpeg-skill
+ffmpeg-skill	ffmpeg
+finance-billing-ops	ecc-tools-cost-audit
+financial-modeling	startup-financial-modeling
+financial-statements	quarterly-review
+find-docs	documentation-lookup
+fine-tuning-axolotl	llm-fine-tuning
+fine-tuning-expert	llm-fine-tuning, peft-fine-tuning
+fine-tuning-serving-openpi	openpi
+fine-tuning-unsloth	peft-fine-tuning
+fine-tuning-with-trl	llm-fine-tuning, trl-training
+firebase-hosting-basics	firebase-app-hosting-basics
+firecrawl	firecrawl-automation
+firecrawl-build	firecrawl-build-interact, firecrawl-build-onboarding, firecrawl-build-scrape, firecrawl-build-search
+firecrawl-build-interact	firecrawl-build
+firecrawl-build-onboarding	firecrawl-build
+firecrawl-build-scrape	firecrawl-build
+firecrawl-build-search	firecrawl-build
+firecrawl-interact	firecrawl-scrape
+firecrawl-scrape	firecrawl-interact, firecrawl-search
+firecrawl-search	firecrawl-scrape
+fish-audio	fish-audio-ace
+fish-audio-ace	fish-audio
+fix-merge-conflicts	workflow-merge-conflicts
+fixer-automation	fixer-io-automation
+fixer-io-automation	fixer-automation
+flow-nexus-platform	agent-challenges, agent-payments
+flow-nexus-swarm	agent-swarm
+fluentbit-generator	fluentbit-validator
+flutter-dev	flutter
+flux-ace	clone-ad, gpt-image-by-acedatacloud, happyhorse-video, minimax-ace, nano-banana-image, seedance-video, suno-by-acedatacloud
+flux-image	flux-image-gen
+flux-image-gen	flux-image
+folklore-variant-evidence	scientific-thinking-literature-review
+foreign-academic-docx-publisher	foreign-academic-html-publisher, foreign-academic-pptx-publisher
+foreign-academic-html-publisher	foreign-academic-docx-publisher, foreign-academic-pptx-publisher
+foreign-academic-lesson-translator	foreign-academic-quick-translator, foreign-academic-translator-plus
+foreign-academic-pdf-reader	foreign-academic-pptx-reader
+foreign-academic-pptx-publisher	foreign-academic-docx-publisher, foreign-academic-html-publisher
+foreign-academic-pptx-reader	foreign-academic-pdf-reader
+foreign-academic-quality-auditor	foreign-academic-quality-auditor-plus
+foreign-academic-quality-auditor-plus	foreign-academic-quality-auditor
+foreign-academic-quick-translator	foreign-academic-lesson-translator
+foreign-academic-translator-lite	foreign-academic-translator-plus
+foreign-academic-translator-plus	foreign-academic-translator-lite
+format-conversion	write-sequences
+founder-coach	mental-health-analyzer
+framer-motion	framer-motion-ui
+framer-motion-ui	framer-motion
+framework-to-capacitor	webapp-to-capacitor
+free-tools	suede-free-tools
+freshdesk-automation	helpdesk-automation, hubspot-automation
+frontend-security-coder	agent-coder
+frontend-to-backend-requirements	backend-to-frontend-handoff-docs
+frontend-ui-dark-ts	ui-web
+full	exam-cram, exam-help, exam-review
+funpay-connector	playerok-connector
+game-designer	game-design
+game-developer	multiplayer
+gap-open-interpreter-skill	earnings-calendar-planner-skill, earnings-momentum-setup-skill, earnings-preview-skill, earnings-reaction-interpreter-skill, pead-opportunity-skill, policy-headline-interpreter-skill
+gcp-cloud-run	aws-serverless
+gcp-gke	azure-aks
+gdoc-to-markdown	confluence-to-markdown
+gdpr-compliance	gdpr-data-handling, privacy-check
+gdpr-data-handling	gdpr-compliance
+gemini-api	gemini-api-dev
+gemini-live-api-dev	gemini-live-api
+generate-image	flux-ace
+generate-youtube-thumbnail	youtube-thumbnail, youtube-thumbnail-design
+generating-image-ads	app-promo-guide
+generating-product-photos	make-product-photos
+genmol-nim	bionemo-genmol-nim
+genshijin	genshijin-help, genshijin-review
+genshijin-compress	genshijin
+genshijin-crew	genshijin, genshijin-help, genshijin-review
+genshijin-help	genshijin
+genshijin-review	genshijin
+geo	geo-fundamentals, geo-platform-optimizer, web-content
+geo-ai-visibility	geo-fundamentals, geo-platform-optimizer, web-content
+geo-citability	web-content
+geo-content-optimizer	web-content
+geo-optimizer	geo-content-optimizer, geo-fundamentals, geo-platform-optimizer
+geo-schema	seo-schema
+gget	scientific-pkg-gget
+gguf-quantization	llama-cpp
+gha-security-review	tm-security-review
+ghost-scan-secrets	secrets-scan
+git-commit	commit, commit-helper, genshijin-commit
+git-pushing	commit-helper
+git-worktree	git-worktree-manager, git-worktree-runner, worktree-manager-skill
+git-worktree-clean	clean-worktrees, git-worktree-remove
+git-worktree-manager	git-worktree, worktree-manager-skill
+git-worktree-remove	git-worktree-clean, worktree-manager-skill
+git-worktree-runner	clean-worktrees, git-worktree
+git-worktree-status	git-worktree
+git-worktrees	git-worktree
+github-actions-generator	gitlab-ci-generator
+github-code-review	agent-code-review-swarm, agent-swarm-pr
+github-multi-repo	agent-multi-repo-swarm, agent-swarm-pr
+github-project-management	agent-swarm-issue, agent-swarm-pr, github-release-management
+github-release-management	agent-release-swarm, github-project-management, release-management
+github-repo-scout	skill-scout
+gitlab-ci	gitlab-ci-generator, gitlab-ci-patterns
+gitlab-ci-patterns	gitlab-ci, gitlab-ci-generator
+gitlab-ci-validator	gitlab-ci-generator
+gke-ai-troubleshooting-tpu-dynamic-slices-monitoring	gke-ai-troubleshooting-tpu-partition-overlap
+gke-ai-troubleshooting-tpu-metrics-monitoring	gke-ai-troubleshooting-tpu-mxla-hang, gke-ai-troubleshooting-tpu-performance-degradation
+gke-ai-troubleshooting-tpu-mxla-hang	gke-ai-troubleshooting-tpu-metrics-monitoring, gke-ai-troubleshooting-tpu-performance-degradation
+gke-ai-troubleshooting-tpu-partition-overlap	gke-ai-troubleshooting-tpu-dynamic-slices-monitoring
+gke-ai-troubleshooting-tpu-performance-degradation	gke-ai-troubleshooting-tpu-metrics-monitoring, gke-ai-troubleshooting-tpu-mxla-hang
+gke-ai-troubleshooting-tpu-slice-mig-stuck-updating	gke-ai-troubleshooting-tpu-vm-repair-stuck
+gke-ai-troubleshooting-tpu-vm-repair-stuck	gke-ai-troubleshooting-tpu-slice-mig-stuck-updating
+gke-cost-analysis	gke-cost-optimization
+gke-cost-optimization	cost-optimization, gke-cost-analysis
+gke-networking	gke-service-networking
+gke-platform-security	gke-workload-security
+gke-storage	gke-storage-troubleshooting
+gke-storage-troubleshooting	gke-storage
+gke-workload-identity	gke-workload-security
+gke-workload-scaling	gke-workload-scaling-troubleshooting
+gke-workload-scaling-troubleshooting	gke-workload-scaling
+gke-workload-security	gke-platform-security, gke-workload-identity
+gmail-automation	outlook-automation
+go-api-design	api-design, design-api
+go-concurrency-patterns	go-concurrency-review
+go-data-structures	golang-data-structures
+go-database	db-migrator
+go-dependency-injection	golang-dependency-injection
+go-design-patterns	design-patterns
+go-error-handling	golang-error-handling
+godot-gdscript-patterns	godot-patterns
+godot-patterns	godot-gdscript-patterns
+gog-cli	google-workspace-ops
+golang-continuous-integration	github-actions-generator
+golang-data-structures	go-data-structures
+golang-dependency-injection	go-dependency-injection
+golang-error-handling	go-error-handling
+golang-grpc	grpc-golang
+golang-observability	go-observability
+golang-samber-do	golang-samber-ro, golang-samber-slog
+golang-samber-lo	golang-samber-ro
+golang-samber-mo	golang-samber-ro
+golang-samber-ro	golang-samber-do, golang-samber-lo, golang-samber-mo
+golang-samber-slog	golang-samber-do
+golang-spf13-cobra	golang-spf13-viper
+golang-spf13-viper	golang-spf13-cobra
+golang-swagger	agent-docs-api-openapi
+golang-uber-dig	golang-uber-fx
+golang-uber-fx	golang-uber-dig
+goldapple-connector	av-connector, dixy-connector, lavka-connector, onlinetrade-connector, perekrestok-connector, pyaterochka-connector, vseinstrumenti-connector, yandex-connector, yandex-eda-connector
+gomarble-skills-google-ads-audit	gomarble-skills-meta-ads-audit
+gomarble-skills-meta-ads-audit	gomarble-skills-google-ads-audit
+gongwen-grassroots	gongwen-data, gongwen-draft, gongwen-report
+gongwen-hospital	gongwen-data
+gongwen-k12	gongwen-draft, gongwen-minutes, gongwen-report, gongwen-speech
+gongwen-soe	gongwen-draft, gongwen-minutes, gongwen-party, gongwen-report, gongwen-speech
+gongwen-university	gongwen-draft, gongwen-party, gongwen-report, gongwen-speech
+goofish-item-detail	ebay-item-detail, everyinfra-xianyu
+goofish-search-list	everyinfra-xianyu
+google-admin-automation	segment-automation
+google-ads-audit	meta-ads-audit
+google-ads-budget-pacing	amazon-ads-budget-pacing, bing-ads-budget-pacing, facebook-ads-budget-pacing, linkedin-ads-budget-pacing, tiktok-ads-budget-pacing
+google-ads-client-report	amazon-ads-client-report, bing-ads-client-report, bing-ads-performance-report, facebook-ads-client-report, google-ads-performance-report, linkedin-ads-client-report, tiktok-ads-client-report
+google-ads-depth-of-analysis	meta-depth-of-analysis
+google-ads-landing	google-ads
+google-ads-performance-report	amazon-ads-client-report, amazon-ads-performance-report, bing-ads-client-report, bing-ads-performance-report, bing-shopping-ads-product-performance, facebook-ads-performance-report, google-ads-client-report, linkedin-ads-client-report, linkedin-ads-performance-report, tiktok-ads-performance-report
+google-ads-pmax-scaling	google-ads-pmax-evaluation
+google-ads-shopping	google-ads-strategy
+google-agents-cli-adk-code	google-agents-cli-observability, google-agents-cli-workflow
+google-agents-cli-observability	google-agents-cli-adk-code, google-agents-cli-workflow
+google-agents-cli-onboarding	google-agents-cli-workflow
+google-agents-cli-publish	google-agents-cli-deploy
+google-agents-cli-workflow	google-agents-cli-adk-code, google-agents-cli-observability, google-agents-cli-onboarding
+google-analytics-automation	amplitude-automation, mixpanel-automation
+google-business-profile-client-report	google-business-profile-performance-report
+google-business-profile-performance-report	google-business-profile-client-report, google-business-profile-search-keywords
+google-business-profile-search-keywords	google-business-profile-client-report, google-business-profile-performance-report
+google-calendar-automation	gws-calendar, outlook-calendar-automation
+google-cicd-terraform	google-cicd-deploy
+google-classroom-automation	google_classroom-automation
+google-cloud-scc-remediation	google-cloud-scc-query
+google-cloud-slo-alert-configuration	cloud-monitoring-alert-configuration
+google-cloud-storage-bucket-architect	google-cloud-storage-basics
+google-cloud-storage-diagnostic	google-cloud-storage-basics
+google-cloud-storage-fuse	google-cloud-storage-basics
+google-cloud-waf-cost-optimization	google-cloud-waf-operational-excellence, google-cloud-waf-performance-optimization, google-cloud-waf-reliability, google-cloud-waf-security, google-cloud-waf-sustainability
+google-cloud-waf-operational-excellence	google-cloud-waf-cost-optimization, google-cloud-waf-performance-optimization, google-cloud-waf-reliability, google-cloud-waf-security, google-cloud-waf-sustainability
+google-cloud-waf-performance-optimization	google-cloud-waf-cost-optimization, google-cloud-waf-operational-excellence, google-cloud-waf-reliability, google-cloud-waf-security, google-cloud-waf-sustainability
+google-cloud-waf-reliability	google-cloud-waf-cost-optimization, google-cloud-waf-operational-excellence, google-cloud-waf-performance-optimization, google-cloud-waf-security, google-cloud-waf-sustainability
+google-cloud-waf-security	google-cloud-waf-cost-optimization, google-cloud-waf-operational-excellence, google-cloud-waf-performance-optimization, google-cloud-waf-reliability, google-cloud-waf-sustainability
+google-cloud-waf-sustainability	google-cloud-waf-cost-optimization, google-cloud-waf-operational-excellence, google-cloud-waf-performance-optimization, google-cloud-waf-reliability, google-cloud-waf-security
+google-drive-automation	gws-drive
+google-image-api-skill	google-maps-api-skill, google-maps-reviews-api-skill, google-maps-search-api-skill, google-news-api-skill, youtube-api-skill, youtube-batch-transcript-extractor-api-skill, youtube-channel-api-skill, youtube-comments-api-skill, youtube-search-api-skill, youtube-transcript-analysis-api-skill, youtube-transcript-extractor-api-skill, youtube-video-api-skill, zhihu-search-api-skill
+google-maps-api-skill	google-image-api-skill, google-maps-reviews-api-skill, google-maps-search-api-skill, google-news-api-skill, youtube-api-skill, youtube-batch-transcript-extractor-api-skill, youtube-channel-api-skill, youtube-comments-api-skill, youtube-search-api-skill, youtube-transcript-analysis-api-skill, youtube-transcript-extractor-api-skill, youtube-video-api-skill, zhihu-search-api-skill
+google-maps-reviews-api-skill	google-image-api-skill, google-maps-api-skill, google-maps-search-api-skill, google-news-api-skill, youtube-api-skill, youtube-batch-transcript-extractor-api-skill, youtube-channel-api-skill, youtube-comments-api-skill, youtube-search-api-skill, youtube-transcript-analysis-api-skill, youtube-transcript-extractor-api-skill, youtube-video-api-skill, zhihu-search-api-skill
+google-maps-search-api-skill	google-image-api-skill, google-maps-api-skill, google-maps-reviews-api-skill, google-news-api-skill, youtube-api-skill, youtube-batch-transcript-extractor-api-skill, youtube-channel-api-skill, youtube-comments-api-skill, youtube-search-api-skill, youtube-transcript-analysis-api-skill, youtube-transcript-extractor-api-skill, youtube-video-api-skill, zhihu-search-api-skill
+google-mobile-ads-banner	google-mobile-ads-validate
+google-mobile-ads-get-started	google-mobile-ads-validate
+google-mobile-ads-interstitial	google-mobile-ads-validate
+google-mobile-ads-rewarded	google-mobile-ads-validate
+google-mobile-ads-validate	google-mobile-ads-banner, google-mobile-ads-get-started, google-mobile-ads-interstitial, google-mobile-ads-rewarded
+google-news-api-skill	google-image-api-skill, google-maps-api-skill, google-maps-reviews-api-skill, google-maps-search-api-skill, youtube-api-skill, youtube-batch-transcript-extractor-api-skill, youtube-channel-api-skill, youtube-comments-api-skill, youtube-search-api-skill, youtube-transcript-analysis-api-skill, youtube-transcript-extractor-api-skill, youtube-video-api-skill, zhihu-search-api-skill
+google-search-console-automation	google_search_console-automation
+google-search-console-keyword-opportunities	search-console, search-console-insights
+google-sheets	gws-sheets-read
+google-social-media-finder	social-media-finder-skill
+google-workspace-cli	google-workspace-ops, gws-gmail-send
+google-workspace-ops	google-workspace-pro
+google-workspace-pro	google-workspace-ops
+google_admin-automation	google-admin-automation, segment-automation
+google_classroom-automation	google-classroom-automation
+google_search_console-automation	google-search-console-automation
+googlemeet-automation	gws-meet
+googlesheets-automation	gws-sheets
+googleslides-automation	gws-slides
+goose-product-photos	make-product-photos
+goose-video	goose-video-local
+goose-video-local	goose-video
+gpt-image-by-acedatacloud	seedance-video
+gpt-image-edit	image-edit
+graphql-architect	backend-architect
+grok-video	happyhorse-video, nano-banana-image, seedance-video, veo-video, wan-video
+growth-engineering	marketing-growth-bundle
+growth-pulse	customer-pulse, customer-pulse-check
+grpc-golang	golang-grpc
+grpo-rl-training	post-training-grpo-rl-training
+grpo-rlvr-training	grpo-rl-training, post-training-grpo-rl-training
+gsap-frameworks	gsap-react
+gsap-react	gsap-frameworks
+gsap-scrolltrigger-storytelling	gsap-scrolltrigger
+gstack-openclaw-ceo-review	plan-ceo-review, plan-pipeline-ceo-review
+guard	safety-guard
+guarding-destructive-operations	safety-guard
+guide-deepen-module	deepen-module
+gws-gmail-forward	gws-gmail
+gws-gmail-read	gws-gmail
+gws-gmail-reply	gws-gmail
+gws-gmail-reply-all	gws-gmail
+gws-gmail-send	gws-gmail
+gws-gmail-triage	gws-gmail
+gws-gmail-watch	gws-gmail
+gws-modelarmor	gws-modelarmor-create-template, gws-modelarmor-sanitize-prompt, gws-modelarmor-sanitize-response
+gws-modelarmor-create-template	gws-modelarmor, gws-modelarmor-sanitize-prompt, gws-modelarmor-sanitize-response
+gws-modelarmor-sanitize-prompt	gws-modelarmor, gws-modelarmor-create-template, gws-modelarmor-sanitize-response
+gws-modelarmor-sanitize-response	gws-modelarmor, gws-modelarmor-create-template, gws-modelarmor-sanitize-prompt
+gws-sheets-append	gws-sheets-read
+gws-sheets-read	gws-sheets-append
+happyhorse-video	seedance-video
+hardening-docker-containers-for-production	dockerfile-generator
+hardening-linux-endpoint-with-cis-benchmark	cis-benchmarks, hardening-windows-endpoint-with-cis-benchmark
+hardening-windows-endpoint-with-cis-benchmark	cis-benchmarks, hardening-linux-endpoint-with-cis-benchmark
+harness-bench	harness-security-bench
+harness-security-bench	harness-bench
+harness-sync	harness-plan
+headspin-migration-skill	aws-device-farm-migration-skill, browserstack-migration-skill, cypress-cloud-migration-skill, kobiton-migration-skill, perfecto-migration-skill, saucelabs-migration-skill
+healthcare-emr-patterns	healthcare-cdss-patterns
+helius-dflow	helius-jupiter, helius-phantom
+helius-jupiter	helius-dflow, helius-phantom
+helius-phantom	helius-dflow, helius-jupiter
+helm-chart-builder	helm-chart-scaffolding
+helm-chart-scaffolding	helm-chart-builder
+helpdesk-automation	freshdesk-automation
+herdr-fleet	orca-fleet, superset-fleet, tmux-fleet
+heroui-native	heroui-react
+heroui-react	heroui-native
+heygen	heygen-best-practices
+heygen-automation	heygen-best-practices
+hf-cloud-sagemaker-deployment-planner	hf-cloud-sagemaker-production-defaults
+hf-cloud-sagemaker-iam-preflight	hf-cloud-sagemaker-production-defaults
+hf-cloud-sagemaker-production-defaults	hf-cloud-sagemaker-deployment-planner, hf-cloud-sagemaker-iam-preflight
+high-quality-compounder-finder-skill	breakout-candidate-finder-skill
+hipaa-compliance	healthcare-phi-compliance
+hive-mind	agent-swarm, hive-mind-advanced
+hivemind	agent-swarm
+hivemind-memory	deeplake-memory
+homelab-network-readiness	linux-homelab-network
+honest-link-outreach	suede-link-outreach
+hookify-rules	writing-rules
+houdini	blender
+hreflang-international	hreflang-check
+hsb-ip-create-top	hsb-ip-def
+hsb-ip-def	hsb-ip-create-top, hsb-ip-packetizer
+hsb-ip-packetizer	hsb-ip-def
+huaweicloud-blog	sspai
+hugging-face-cli	hugging-face-jobs
+hugging-face-jobs	hugging-face-cli
+huggingface-tokenizers	tokenization-huggingface-tokenizers
+hunting-for-data-exfiltration-indicators	hunting-for-data-staging-before-exfiltration
+hunting-for-data-staging-before-exfiltration	hunting-for-data-exfiltration-indicators
+hunting-for-dcom-lateral-movement	hunting-for-lateral-movement-via-wmi
+hunting-for-dns-tunneling-with-zeek	detecting-dns-exfiltration-with-dns-query-analysis
+hunting-for-lateral-movement-via-wmi	hunting-for-dcom-lateral-movement, hunting-for-persistence-via-wmi-subscriptions
+hunting-for-living-off-the-cloud-techniques	hunting-for-living-off-the-land-binaries
+hunting-for-living-off-the-land-binaries	hunting-for-living-off-the-cloud-techniques
+hunting-for-persistence-mechanisms-in-windows	hunting-for-registry-run-key-persistence, hunting-for-startup-folder-persistence, hunting-for-suspicious-scheduled-tasks
+hunting-for-persistence-via-wmi-subscriptions	hunting-for-dcom-lateral-movement, hunting-for-lateral-movement-via-wmi
+hunting-for-registry-run-key-persistence	hunting-for-persistence-mechanisms-in-windows
+hunting-for-startup-folder-persistence	hunting-for-persistence-mechanisms-in-windows
+hunting-for-suspicious-scheduled-tasks	hunting-for-persistence-mechanisms-in-windows
+hupu-upload	alipay-upload, baijiahao-upload, dayu-upload, douyin-upload, facebook-upload, instagram-upload, kuaishou-upload, meta-upload, tencent-upload, wechat-upload, weibo-upload, xiaohongshu-upload, xueqiu-upload, youtube-upload, zhihu-upload
+hybrid-cloud-networking	hybrid-cloud-architect
+hyperframes	app-promo-guide
+hyperframes-ad-director	app-promo-guide
+hyperframes-animation	oil-motion
+hyperframes-explainer-builder	hyperframes-testimonial-builder
+hyperframes-local-promo	app-promo-guide
+hyperframes-testimonial-builder	hyperframes-explainer-builder
+hypogenic	scientific-thinking-literature-review
+i4h-workflow-dataset-annotate	i4h-workflow-dataset-convert, i4h-workflow-dataset-mimic, i4h-workflow-dataset-replay, i4h-workflow-dataset-teleop
+i4h-workflow-dataset-convert	i4h-workflow-dataset-annotate, i4h-workflow-dataset-mimic, i4h-workflow-dataset-replay, i4h-workflow-dataset-teleop
+i4h-workflow-dataset-mimic	i4h-workflow-dataset-annotate, i4h-workflow-dataset-convert, i4h-workflow-dataset-replay, i4h-workflow-dataset-teleop
+i4h-workflow-dataset-replay	i4h-workflow-dataset-annotate, i4h-workflow-dataset-convert, i4h-workflow-dataset-mimic, i4h-workflow-dataset-teleop
+i4h-workflow-dataset-teleop	i4h-workflow-dataset-annotate, i4h-workflow-dataset-convert, i4h-workflow-dataset-mimic, i4h-workflow-dataset-replay
+i4h-workflow-e2e	i4h-workflow-create, i4h-workflow-finetune, i4h-workflow-setup, i4h-workflow-validate
+iap-agent-platform-troubleshooting	agent-platform-troubleshooting
+identify-assumptions-existing	identify-assumptions-new
+identify-assumptions-new	identify-assumptions-existing
+image-edit	gpt-image-edit
+image-gen	image-gen-prompts, imagegen
+image-seo	image-seo-audit
+image-seo-audit	image-seo
+imagegen	image-gen, image-gen-prompts
+implementation-planning	writing-plans
+implementing-aws-security-hub	implementing-aws-security-hub-compliance
+implementing-aws-security-hub-compliance	implementing-aws-security-hub
+implementing-cloud-security-posture-management	implementing-cloud-vulnerability-posture-management
+implementing-cloud-vulnerability-posture-management	cloud-security, implementing-cloud-security-posture-management
+implementing-code-signing-for-artifacts	implementing-sigstore-for-software-signing
+implementing-container-network-policies-with-calico	implementing-kubernetes-network-policy-with-calico
+implementing-email-sandboxing-with-proofpoint	implementing-proofpoint-email-security-gateway
+implementing-github-advanced-security-for-code-scanning	sast-configuration, security-scanning-security-sast
+implementing-hashicorp-vault-dynamic-secrets	aws-secrets-rotation, implementing-secrets-management-with-vault
+implementing-honeypot-for-ransomware-detection	implementing-honeytokens-for-breach-detection
+implementing-honeytokens-for-breach-detection	implementing-honeypot-for-ransomware-detection
+implementing-iso-27001-information-security-management	iso27001-compliance
+implementing-kubernetes-network-policy-with-calico	implementing-container-network-policies-with-calico
+implementing-kubernetes-pod-security-standards	implementing-pod-security-admission-controller
+implementing-mitre-attack-coverage-mapping	mapping-mitre-attack-techniques
+implementing-mtls-for-zero-trust-services	mtls-configuration
+implementing-network-traffic-analysis-with-arkime	performing-network-traffic-analysis-with-tshark
+implementing-ot-incident-response-playbook	building-incident-response-playbook
+implementing-pci-dss-compliance-controls	pci-dss-compliance
+implementing-pod-security-admission-controller	implementing-kubernetes-pod-security-standards
+implementing-purdue-model-network-segmentation	implementing-network-segmentation-for-ot
+implementing-secrets-management-with-vault	hashicorp-vault, implementing-hashicorp-vault-dynamic-secrets
+implementing-threat-modeling-with-mitre-attack	implementing-mitre-attack-coverage-mapping
+implementing-zero-trust-in-cloud	zero-trust, zero-trust-architect
+implementing-zero-trust-network-access	zero-trust, zero-trust-architect
+import-audio	import-track
+improve-animations	improve-react
+indesign	adobe
+influencer-marketing	influencer-creator
+influencer-outreach	suede-influencer-outreach
+infoq	aliyun-community, douban, jianshu, modelscope, netease, sohu, tencentcloud-community, volcengine-community
+information-security-manager-iso27001	iso27001-compliance
+infrastructure-skypilot	skypilot-multi-cloud-orchestration
+instagram	facebook, threads
+instagram-hashtag-posts	instagram-place-posts, instagram-profile-posts
+instagram-place-posts	instagram-hashtag-posts, instagram-profile-posts
+instagram-profile-posts	instagram-hashtag-posts, instagram-place-posts
+instagram-upload	facebook-upload, meta-upload
+integration-connectors-troubleshooting	integration-connectors-network-troubleshooting
+intent-driven-development	spec-driven-development
+inventory-planner	inventory-reorder-planner
+inventory-reorder-planner	inventory-planner
+ios-pentest	security-bounty-hunter
+ios-simulator-skill	limrun-ios-simulator
+ip2location-automation	ip2location-io-automation
+ip2location-io-automation	ip2location-automation
+iphone-apps	macos-apps
+isaac-cable-insertion-policy-training	isaac-cable-insertion-policy-deployment
+isms-audit-expert	iso27001-audit-prep, qms-audit-expert
+iso13485-audit-prep	iso27001-audit-prep
+iso27001-audit-prep	iso13485-audit-prep
+iso42001-specialist	aims-audit
+ito-inference	ito-training
+ito-training	ito-inference
+java-coding-standards	coding-standards
+javascript-typescript-typescript-scaffold	python-development-python-scaffold, systems-programming-rust-project
+jest-skill	mocha-skill
+jetson-build-source	jetson-init-source, jetson-promote-image
+jetson-customize-clocks	jetson-customize-nvpmodel
+jetson-customize-mgbe	jetson-customize-uphy
+jetson-customize-nvpmodel	jetson-customize-clocks
+jetson-customize-pcie	jetson-customize-uphy
+jetson-customize-uphy	jetson-customize-mgbe, jetson-customize-pcie, jetson-customize-usb
+jetson-customize-usb	jetson-customize-uphy
+jetson-flash-image	jetson-promote-image, jetson-validate-image
+jetson-init-image	jetson-init-source, jetson-init-target
+jetson-init-source	jetson-build-source, jetson-init-target
+jetson-init-target	jetson-init-image, jetson-init-source, jetson-set-target
+jetson-llm-benchmark	jetson-llm-serve
+jetson-llm-serve	jetson-llm-benchmark
+jetson-print-bsp-info	jetson-print-device-info
+jetson-print-device-info	jetson-print-bsp-info
+jetson-promote-image	jetson-build-source, jetson-flash-image
+jetson-set-target	jetson-init-target
+jetson-validate-image	jetson-flash-image
+jetson-video-benchmark	jetson-video-pipeline, jetson-video-recipe
+jetson-video-capability	jetson-video-setup
+jetson-video-pipeline	jetson-video-benchmark, jetson-video-recipe
+jetson-video-recipe	jetson-video-benchmark, jetson-video-pipeline
+jetson-video-setup	jetson-video-benchmark, jetson-video-capability, jetson-video-pipeline
+jianshu	aliyun-community, douban, infoq, modelscope, netease, sohu, tencentcloud-community, volcengine-community
+jira-automation	miro-automation
+job-profitability-analyzer	margin-analyzer
+journal-entry	journal-entry-prep
+journal-entry-prep	journal-entry
+journey-map	customer-journey-map
+json-render-react	json-render-core, json-render-react-native
+json-render-react-native	json-render-core, json-render-react
+jtbd-map	dbs-jtbd
+k6-load-testing	load-testing
+k8s-manifest-generator	k8s-yaml-generator
+k8s-security-policies	kubernetes-security
+k8s-yaml-generator	k8s-yaml-validator
+kermt-add-cmim-pretrain	bionemo-kermt-add-cmim-pretrain
+kermt-continue-pretrain	bionemo-kermt-continue-pretrain
+kermt-embed	bionemo-kermt-embed, kermt-continue-pretrain, kermt-finetune
+kermt-finetune	bionemo-kermt-finetune
+kermt-infer	bionemo-kermt-infer
+kermt-pretrain-scratch	bionemo-kermt-pretrain-scratch
+kermt-setup	bionemo-kermt-setup
+keyword-cluster	seo-cluster, seo-keyword-cluster
+khe-decision	council
+kill-ai-slop	audit-ai-design-slop, no-ai-design-slop, no-ai-slop
+kit-automation	convertkit-automation
+klaviyo-automation	close-automation, sms-alert-automation
+kling	clone-ad, gpt-image-by-acedatacloud, happyhorse-video, nano-banana-image, seedance-video, suno-by-acedatacloud
+kling-ace	flux-ace
+kling-video	kling-ace
+kns-connector	compday-connector
+kobiton-migration-skill	aws-device-farm-migration-skill, browserstack-migration-skill, cypress-cloud-migration-skill, headspin-migration-skill, perfecto-migration-skill, saucelabs-migration-skill
+kordoc	oma-hwp
+kotlin-coroutines-expert	kotlin-coroutines-flows
+kotlin-coroutines-flows	kotlin-coroutines-expert
+kotlin-exposed-patterns	kotlin-patterns
+kotlin-ktor-patterns	kotlin-patterns
+kotlin-patterns	kotlin-exposed-patterns, kotlin-ktor-patterns
+kotlin-specialist	kotlin-coroutines-expert
+kotlin-testing	rust-testing
+kpi-dashboard-design	dashboard-design
+kuaishou	everyinfra-kuaishou
+kuaishou-upload	bilibili-upload, dayu-upload, douyin-upload, facebook-upload, meta-upload, tencent-upload, xiaohongshu-upload
+lamoda-connector	av-connector, avito-connector, citilink-connector, dixy-connector, dns-connector, goldapple-connector, lavka-connector, megamarket-connector, onlinetrade-connector, perekrestok-connector, pyaterochka-connector, taobao-connector, vseinstrumenti-connector, yandex-connector, yandex-eda-connector
+landing-optimizer	app-promo-guide
+landing-page	landing-page-design
+landing-page-audit	landing-page-conversion-audit
+landing-page-conversion-audit	landing-page-audit
+landing-page-copywriter	landing-page-generator
+landing-page-designer	landing-page, landing-page-design
+lark-doc	lark-whiteboard
+lark-drive	lark-markdown
+lark-workflow-standup-report	lark-calendar, lark-task
+launch-darkly-automation	launch_darkly-automation
+launch_darkly-automation	launch-darkly-automation
+lavka-connector	av-connector, dixy-connector, goldapple-connector, onlinetrade-connector, perekrestok-connector, pyaterochka-connector, vseinstrumenti-connector, yandex-connector, yandex-eda-connector
+lcsc	mouser
+lead-magnets	suede-lead-magnets
+lead-triage	sales-lead-triage
+learn-deep	learn-crossover, learn-feynman, learn-occam, learn-prototype
+learn-teach	teach
+legacy	app-promo-guide
+lemanapro-connector	baucenter-connector, domlenta-connector, maxidom-connector
+lemon-squeezy-automation	lemon_squeezy-automation
+lemon_squeezy-automation	lemon-squeezy-automation
+lenta-connector	metro-connector
+lettuce-skill	behave-skill, cucumber-skill
+level-designer	narrative-designer
+lever-sandbox-automation	lever-automation
+lgpd-privacy-policy	lgpd-dpo-encarregado
+li-repurpose	content-repurpose
+limrun-detox-testing	limrun-maestro-testing
+limrun-ios-simulator	ios-simulator-skill
+limrun-maestro-testing	limrun-detox-testing
+limrun-xcode	limrun-xcode-bazel
+limrun-xcode-bazel	limrun-xcode
+linkedin-ads	paid-ads
+linkedin-ads-account-settings-and-structure-audit	linkedin-ads-conversion-tracking-audit
+linkedin-ads-budget-pacing	amazon-ads-budget-pacing, bing-ads-budget-pacing, facebook-ads-budget-pacing, google-ads-budget-pacing, tiktok-ads-budget-pacing
+linkedin-ads-client-report	amazon-ads-client-report, amazon-ads-performance-report, bing-ads-client-report, bing-ads-performance-report, bing-shopping-ads-product-performance, facebook-ads-client-report, facebook-ads-performance-report, google-ads-client-report, google-ads-performance-report, linkedin-ads-performance-report, tiktok-ads-client-report
+linkedin-ads-conversion-tracking-audit	bing-ads-conversion-tracking-audit
+linkedin-ads-creative-fatigue	facebook-ads-creative-fatigue
+linkedin-ads-creative-performance-analysis	facebook-ads-creative-performance-analysis, tiktok-ads-creative-performance-analysis
+linkedin-ads-performance-report	amazon-ads-client-report, amazon-ads-performance-report, bing-ads-client-report, bing-ads-performance-report, bing-shopping-ads-product-performance, facebook-ads-performance-report, google-ads-client-report, google-ads-performance-report, linkedin-ads-client-report, tiktok-ads-client-report, tiktok-ads-performance-report
+linkedin-authority-architect	linkedin-authority-builder
+linkedin-authority-builder	linkedin-authority-architect
+linkedin-content	personal-branding
+linkedin-profile	profile-optimizer
+linkedin-profile-optimizer	profile-optimizer
+linting-neostandard-eslint9	eslint-fix
+linux-administration	linux-system-admin
+linux-auditd-rules	linux-benchmark-scanning, linux-file-integrity
+linux-benchmark-scanning	linux-auditd-rules, linux-file-integrity
+linux-file-integrity	linux-auditd-rules, linux-benchmark-scanning
+linux-hardening	linux-server-hardening
+linux-mysql-mariadb	linux-postgresql
+linux-network-admin	linux-network-troubleshooting
+linux-network-troubleshooting	linux-network-admin
+linux-perf-profiling	linux-perf-tuning
+linux-perf-tuning	linux-perf-profiling
+linux-postgresql	linux-mysql-mariadb
+linux-server-hardening	linux-hardening, linux-server-provisioning
+linux-server-provisioning	linux-server-hardening
+linux-service-management	systemd-services
+linux-shell-scripting	bash-script-generator, linux-system-admin
+linux-webstack	linux-nginx
+lip-sync	lipsync
+lipsync	lip-sync
+list-segment-builder	audience-segment-builder
+literature-review	systematic-literature-review
+llama-cpp	gguf-quantization
+llama-factory	fine-tuning-expert
+llamaindex	llamaindex-pro
+llm-fine-tuning	fine-tuning-axolotl, fine-tuning-with-trl, peft-fine-tuning
+llm-gateway	nginx-pro
+load-testing	k6-load-testing
+local-seo-audit	ai-seo, seo-local, tech-seo-audit, technical-seo
+local-seo-optimizer	ai-seo
+m365-agents-ts	m365-agents-py
+m6a-peak-calling	atac-peak-calling, clip-peak-calling, peak-calling
+macos-apps	iphone-apps
+magnit-connector	metro-connector
+make-pdf	md-to-pdf
+make-product-photos	generating-product-photos, goose-product-photos
+make-static-ads-claims-extract	make-static-ads-render-review
+make-static-ads-concept-grid	make-static-ads
+make-static-ads-copy-variants	make-static-ads-claims-extract, make-static-ads-compose, make-static-ads-render-review
+make-static-ads-find-references	make-static-ads
+make-static-ads-fix-rejected	make-static-ads
+make-static-ads-graphic-request	make-static-ads
+make-static-ads-render-review	make-static-ads-claims-extract
+make-video-ads	cloning-video-ads
+managed-airflow-dag-authoring	managed-airflow-migrations
+managed-airflow-dag-troubleshooting	managed-airflow-recommendations
+managed-airflow-migrations	managed-airflow-dag-authoring
+managed-airflow-recommendations	managed-airflow-dag-troubleshooting
+manimce-best-practices	manimgl-best-practices
+manimgl-best-practices	manimce-best-practices
+many-chat-automation	many_chat-automation
+many_chat-automation	many-chat-automation
+mapping-mitre-attack-techniques	implementing-mitre-attack-coverage-mapping
+market-research	market-research-reports
+market-research-reports	market-research
+market-sizing	market-sizing-analysis
+market-sizing-analysis	market-sizing, startup-business-analyst-market-opportunity
+marketing-council	council
+markitdown	nutrient-document-processing
+markstream-vue2	markstream-vue2-cli, markstream-vue2-vite
+markstream-vue2-cli	markstream-vue2, markstream-vue2-vite
+markstream-vue2-vite	markstream-vue2, markstream-vue2-cli
+math-tools	statistics-math
+maxidom-connector	baucenter-connector, domlenta-connector, lemanapro-connector
+mcore-run-on-slurm	tao-run-on-slurm
+mcp-builder-ms	build-mcp
+mcp-server-patterns	mcp-server-security
+mcp-server-security	mcp-server-patterns
+mechanistic-interpretability-pyvene	nnsight-remote-interpretability, pyvene-interventions
+media-use	heygen-best-practices
+megamarket-connector	av-connector, avito-connector, citilink-connector, dixy-connector, dns-connector, goldapple-connector, lamoda-connector, lavka-connector, onlinetrade-connector, perekrestok-connector, pyaterochka-connector, taobao-connector, vseinstrumenti-connector, yandex-connector, yandex-eda-connector
+mermaid-expert	mermaid-diagram-specialist
+mermaidjs-v11	beautiful-mermaid, mermaid-diagram-specialist
+message-house	message-house-builder
+message-house-builder	message-house, message-system-architect
+message-system-architect	message-house-builder
+meta-ads-audit	google-ads-audit
+meta-ads-strategy	meta-ads-analyzer
+meta-creative-strategy	ads-creative, facebook-ads
+meta-depth-of-analysis	google-ads-depth-of-analysis
+meta-upload	dayu-upload, facebook-upload, instagram-upload, zhihu-upload
+metamask-agent-wallet	evm-token-decimals
+metro-connector	auchan-connector, lenta-connector, magnit-connector, vkusvill-connector
+microsoft-ads	x-ads
+microsoft-teams	microsoft-teams-automation
+microsoft-teams-automation	microsoft-teams
+microsoft_clarity-automation	microsoft-clarity-automation
+midjourney-ace	flux-ace
+midjourney-image	sora-video
+migrate-to-e2e	playwright-migrate
+migrating-to-post-quantum-cryptography	performing-post-quantum-cryptography-migration
+miles-rl-training	post-training-miles, slime-rl-training
+minimax-ace	flux-ace, gpt-image-by-acedatacloud, happyhorse-video, nano-banana-image, seedance-video, suno-by-acedatacloud
+minimax-video	minimax-ace
+minimax-xlsx	excel-analysis
+mirrord-kafka	mirrord-temporal
+mirrord-temporal	mirrord-kafka
+mistral-ai-automation	mistral_ai-automation
+mistral_ai-automation	mistral-ai-automation
+mixpanel-automation	amplitude-automation, google-analytics-automation
+mk-004	mk-005, mk-006
+mk-005	mk-004, mk-006
+mk-006	mk-004, mk-005
+mk-008	mk-025
+mk-009	mk-010, mk-011
+mk-010	mk-009, mk-011
+mk-011	mk-009, mk-010
+mk-012	mk-120
+mk-014	mk-004
+mk-019	mk-121
+mk-023	mk-030
+mk-027	mk-006
+mk-030	mk-023
+mk-049	mk-050
+mk-050	mk-049
+mk-052	mk-081
+mk-059	mk-058, mk-060, mk-061
+mk-060	mk-059
+mk-061	mk-059, mk-060
+mk-062	mk-071
+mk-065	mk-066
+mk-066	mk-065
+mk-090	mk-435
+mk-100	mk-103
+mk-103	mk-100
+mk-120	mk-012
+mk-121	mk-019
+mk-144	mk-145
+mk-145	mk-144
+mk-148	mk-150
+mk-150	mk-148
+mk-159	mk-148
+mk-184	mk-185
+mk-185	mk-184
+mk-251	mk-257
+mk-257	mk-251
+mk-284	mk-285, mk-286
+mk-285	mk-284, mk-286
+mk-286	mk-284, mk-285
+mk-356	mk-425
+mk-372	mk-421
+mk-374	mk-382, mk-386
+mk-375	mk-377, mk-382
+mk-377	mk-375
+mk-382	mk-384
+mk-383	mk-390
+mk-384	mk-382, mk-385
+mk-385	mk-384
+mk-386	mk-374
+mk-388	mk-382
+mk-390	mk-383
+mk-411	mk-412
+mk-412	mk-411
+mk-421	mk-372
+mk-425	mk-356
+mk-431	mk-433
+mk-435	mk-090
+mobile-emulator-start	mobile-emulator-test
+mobile-security-coder	agent-coder
+model-merging	emerging-techniques-model-merging
+model-pruning	emerging-techniques-model-pruning
+modelscope	aliyun-community, douban, infoq, jianshu, netease, sohu, tencentcloud-community, volcengine-community
+modular-scale-typography	typography-scale-builder
+month-end-close	month-end-prep
+motif-analysis	clip-motif-analysis
+motion-designer	motion-language-designer
+motion-language-designer	motion-designer
+motionboard	app-promo-guide
+mouser	digikey, lcsc
+move-audit	security-bounty-hunter
+multi-agent-brainstorming	multi-agent-patterns
+multi-agent-orchestration	agent-orchestration-advisor, agent-swarm, multi-agent-patterns
+multi-agent-patterns	agent-orchestration-advisor, multi-agent-orchestration
+multi-cloud	multi-cloud-architecture
+multi-cloud-architecture	multi-cloud
+multimodal-audiocraft	audiocraft-audio-generation
+music-to-video	website-to-video
+n8n-code-javascript	n8n-code-python
+n8n-code-python	n8n-code-javascript
+nano-banana-image	seedance-video
+narrative-baseline-mapper	category-narrative-mapper
+narrative-designer	level-designer
+narrative-drift-monitor	narrative-resonance-monitor
+narrative-resonance-monitor	narrative-drift-monitor
+nasa-npr-7123	nasa-npr-7150
+nasa-npr-7150	nasa-npr-7123
+nasa-se-expanded	nasa-se-handbook
+nasa-se-handbook	nasa-se-expanded
+naval-perspective	avatar-naval-ravikant-thinking
+nemo-evaluator-sdk	evaluation-nemo-evaluator
+nemo-mbridge-perf-cpu-offloading	nemo-mbridge-perf-activation-recompute, nemo-mbridge-perf-cuda-graphs, nemo-mbridge-perf-expert-parallel-overlap, nemo-mbridge-perf-memory-tuning
+nemo-mbridge-perf-expert-parallel-overlap	nemo-mbridge-perf-moe-comm-overlap, nemo-mbridge-perf-moe-optimization-workflow
+nemo-mbridge-perf-megatron-fsdp	nemo-mbridge-perf-cuda-graphs, nemo-mbridge-perf-expert-parallel-overlap, nemo-mbridge-perf-memory-tuning, nemo-mbridge-perf-parallelism-strategies, nemo-mbridge-perf-sequence-packing
+nemo-mbridge-perf-moe-comm-overlap	nemo-mbridge-perf-expert-parallel-overlap, nemo-mbridge-perf-moe-optimization-workflow
+nemo-mbridge-perf-moe-dispatcher-selection	nemo-mbridge-perf-moe-optimization-workflow
+nemo-mbridge-perf-moe-hardware-configs	nemo-mbridge-perf-moe-optimization-workflow
+nemo-mbridge-perf-moe-long-context	nemo-mbridge-perf-moe-optimization-workflow
+nemo-mbridge-perf-tp-dp-comm-overlap	nemo-mbridge-perf-cuda-graphs, nemo-mbridge-perf-expert-parallel-overlap, nemo-mbridge-perf-megatron-fsdp, nemo-mbridge-perf-memory-tuning, nemo-mbridge-perf-parallelism-strategies, nemo-mbridge-perf-sequence-packing
+neon-auth	better-auth-components, better-auth-emails
+neon-postgres	neon-postgres-branches
+nerdzao-elite-gemini-high	agent-coder
+netease	aliyun-community, douban, infoq, jianshu, modelscope, sohu, tencentcloud-community, volcengine-community
+new-relic-automation	new_relic-automation
+new_relic-automation	new-relic-automation
+newman-cicd-helper	cicd-pipeline-skill, newman-script-helper
+newman-script-helper	newman-cicd-helper
+news-api-automation	google-maps-automation
+next-partial-prefetching-optimizer	next-partial-prefetching-adoption
+nextjs-best-practices	nextjs-patterns, nextjs-pro
+nextjs-developer	clerk-nextjs-patterns
+nextjs-patterns	nextjs-best-practices, nextjs-pro
+nextjs-pro	nextjs-best-practices, nextjs-patterns
+nix-connector	compday-connector
+nnsight-remote-interpretability	mechanistic-interpretability-pyvene, pyvene-interventions, sparse-autoencoder-training
+no-ai-design-slop	audit-ai-design-slop, kill-ai-slop
+no-ai-slop	kill-ai-slop
+nodejs-backend	nodejs-backend-patterns
+nodejs-backend-patterns	nodejs-backend
+notion-meeting-intelligence	notion-meeting-prep
+notion-research-documentation	research-documentation
+nutrition-goals	nutrition-analyzer
+nuxt-expert	nuxt, nuxt4-patterns
+nv-generate-ct-rflow	nv-generate-mr, nv-generate-mr-brain
+nv-generate-mr	nv-generate-ct-rflow, nv-generate-mr-brain
+nv-generate-mr-brain	nv-generate-ct-rflow, nv-generate-mr, nv-generate-mr-brain-finetune
+nv-generate-mr-brain-finetune	nv-generate-vae-finetune
+nv-generate-vae-finetune	nv-generate-mr-brain-finetune
+nv-reason-ct	nv-reason-cxr, nv-reason-pathwsi
+nv-reason-cxr	nv-reason-ct, nv-reason-pathwsi
+nv-reason-pathwsi	nv-reason-ct, nv-reason-cxr
+nv-segment-ct	nv-segment-ct-finetune, nv-segment-ctmr
+nv-segment-ct-finetune	nv-segment-ct, nv-segment-ctmr
+nv-segment-ctmr	nv-segment-ct, nv-segment-ct-finetune
+nvflare-autofl-report	nvflare-autofl
+nvflare-convert-huggingface	nvflare-convert-lightning, nvflare-convert-pytorch
+nvflare-convert-lightning	nvflare-convert-huggingface, nvflare-convert-pytorch
+nvflare-convert-pytorch	nvflare-convert-huggingface, nvflare-convert-lightning
+nvidia-ontology-management	nvidia-ontology-query, nvidia-ontology-setup
+nvidia-ontology-query	nvidia-ontology-management, nvidia-ontology-setup
+nvidia-ontology-setup	nvidia-ontology-management, nvidia-ontology-query
+nx-workspace-patterns	nx-workspace
+obsidian-knowledge-brain	obsidian-second-brain
+offsite-signal-analyzer	seo-backlinks
+oma-debug	vibe-debug
+onboarding	onboarding-design
+one-drive-automation	dropbox-automation
+onesignal-rest-api-automation	onesignal-user-auth-automation, onesignal_rest_api-automation
+onesignal-user-auth-automation	onesignal-rest-api-automation, onesignal_rest_api-automation
+onesignal_rest_api-automation	onesignal-rest-api-automation, onesignal-user-auth-automation
+onlinetrade-connector	av-connector, citilink-connector, dixy-connector, dns-connector, goldapple-connector, lavka-connector, megamarket-connector, perekrestok-connector, pyaterochka-connector, vseinstrumenti-connector, yandex-connector, yandex-eda-connector
+open-code-review	open-code-review-delegate
+open-code-review-delegate	open-code-review
+openai-knowledge	pymc-bayesian-modeling
+openapi-spec-generation	openapi-spec-generator
+openapi-to-mcp	openapi-to-typescript
+openapi-to-typescript	openapi-to-mcp
+openclaw-deployment-hardening	openclaw-security-hardening
+openfold3-nim	bionemo-openfold3-nim
+openpi	fine-tuning-serving-openpi
+openseo-release-notes	release-dry-run, update-release-notes, write-release-notes
+openspec-apply-change	openspec-continue-change
+openspec-archive-change	openspec-apply-change, openspec-continue-change
+openspec-continue-change	openspec-apply-change
+operating-havoc-c2	operating-sliver-c2
+operating-livekit-agents	building-livekit-agents, debugging-livekit-agents, testing-livekit-agents
+operating-sliver-c2	operating-havoc-c2
+orca-fleet	herdr-fleet, superset-fleet, tmux-fleet
+orch-add-feature	research-ops
+orch-change-feature	orch-add-feature
+orchestrate	agent-swarm, agent-swarm-pr, council
+org-health-diagnostic	business-health-diagnostic
+os-scripting	linux-system-admin
+oschina	cto51, segmentfault
+oss-contribution	pr-etiquette
+ost-render	cycle-render
+outgoing-link-audit	internal-link-audit
+outlook-automation	gmail-automation, outlook-calendar-automation
+outlook-calendar-automation	google-calendar-automation, outlook-automation
+own-creative-diagnosis	meta-creative-analysis
+ozon-connector	dixy-connector, dns-connector, megamarket-connector, taobao-connector
+p-image	ai-avatar-video, ai-image-generation, ai-video-generation, flux-ace, p-video, p-video-avatar
+p-video	ai-avatar-video, ai-image-generation, ai-video-generation, p-image, p-video-avatar
+p-video-avatar	ai-avatar-video, talking-head-production
+page-cro	cro-optimization
+paid-ads	facebook-ads, linkedin-ads, microsoft-ads, pinterest-ads, reddit-ads, tiktok-ads, x-ads
+parsing-artifacts-with-eric-zimmerman-tools	performing-windows-artifact-analysis-with-eric-zimmerman-tools
+pathogen-variant-surveillance	variant-surveillance
+payment-integration	web-payments
+payroll-operations	tax-calendar-proactive
+paywall-upgrade-cro	paywalls
+paywalls	paywall-upgrade-cro
+pc-games	web-games
+pcbway	jlcpcb
+pdb-database	alphafold-database
+pead-opportunity-skill	earnings-calendar-planner-skill, earnings-momentum-setup-skill, earnings-preview-skill, earnings-reaction-interpreter-skill, gap-open-interpreter-skill, policy-headline-interpreter-skill
+peak-calling	atac-peak-calling, clip-peak-calling, m6a-peak-calling
+pedagogical-content-knowledge-developer	technological-pedagogical-content-knowledge-developer
+peft-fine-tuning	fine-tuning-expert, llm-fine-tuning
+percy-migration-skill	applitools-migration-skill
+perekrestok-connector	av-connector, avito-connector, citilink-connector, dixy-connector, dns-connector, goldapple-connector, lamoda-connector, lavka-connector, megamarket-connector, onlinetrade-connector, pyaterochka-connector, taobao-connector, vseinstrumenti-connector, yandex-connector, yandex-eda-connector
+perfecto-migration-skill	aws-device-farm-migration-skill, browserstack-migration-skill, cypress-cloud-migration-skill, headspin-migration-skill, kobiton-migration-skill, saucelabs-migration-skill
+performance	core-web-vitals
+performing-access-review-and-certification	performing-privileged-account-access-review
+performing-active-directory-bloodhound-analysis	conducting-internal-reconnaissance-with-bloodhound-ce, performing-active-directory-vulnerability-assessment
+performing-active-directory-vulnerability-assessment	performing-active-directory-bloodhound-analysis
+performing-bluetooth-security-assessment	performing-iot-security-assessment
+performing-causal-analysis	designing-experiments
+performing-cloud-forensics-investigation	performing-endpoint-forensics-investigation
+performing-cloud-forensics-with-aws-cloudtrail	performing-cloud-log-forensics-with-athena
+performing-cloud-penetration-testing-with-pacu	aws-penetration-testing, performing-gcp-penetration-testing-with-gcpbucketbrute
+performing-content-security-policy-bypass	security-bounty-hunter
+performing-disk-forensics-investigation	forensics-pro, performing-endpoint-forensics-investigation
+performing-endpoint-forensics-investigation	performing-cloud-forensics-investigation, performing-disk-forensics-investigation
+performing-entitlement-review-with-sailpoint-iiq	access-review
+performing-gcp-penetration-testing-with-gcpbucketbrute	performing-cloud-penetration-testing-with-pacu
+performing-iot-security-assessment	performing-bluetooth-security-assessment
+performing-jwt-none-algorithm-attack	exploiting-jwt-algorithm-confusion-attack
+performing-kerberoasting-attack	exploiting-kerberoasting-with-impacket
+performing-kubernetes-etcd-security-assessment	kubernetes-security
+performing-lateral-movement-detection	detecting-lateral-movement-in-network
+performing-linux-log-forensics-investigation	performing-log-analysis-for-forensic-investigation
+performing-memory-forensics-with-volatility3	analyzing-memory-dumps-with-volatility, conducting-memory-forensics-with-volatility, performing-memory-forensics-with-volatility3-plugins
+performing-memory-forensics-with-volatility3-plugins	analyzing-memory-dumps-with-volatility, conducting-memory-forensics-with-volatility, performing-memory-forensics-with-volatility3
+performing-network-forensics-with-wireshark	analyzing-network-traffic-for-incidents, analyzing-network-traffic-of-malware, analyzing-network-traffic-with-wireshark, performing-network-packet-capture-analysis
+performing-network-packet-capture-analysis	analyzing-network-traffic-for-incidents, analyzing-network-traffic-of-malware, analyzing-network-traffic-with-wireshark, performing-network-forensics-with-wireshark
+performing-network-traffic-analysis-with-tshark	implementing-network-traffic-analysis-with-arkime
+performing-oil-gas-cybersecurity-assessment	performing-power-grid-cybersecurity-assessment
+performing-open-source-intelligence-gathering	collecting-open-source-intelligence
+performing-phishing-simulation-with-gophish	performing-red-team-phishing-with-gophish
+performing-post-quantum-cryptography-migration	migrating-to-post-quantum-cryptography
+performing-power-grid-cybersecurity-assessment	performing-oil-gas-cybersecurity-assessment
+performing-privilege-escalation-on-linux	linux-privilege-escalation, performing-privilege-escalation-assessment
+performing-privileged-account-discovery	performing-privileged-account-access-review
+performing-purple-team-atomic-testing	performing-purple-team-exercise
+performing-purple-team-exercise	performing-purple-team-atomic-testing, purple-team
+performing-ransomware-tabletop-exercise	performing-soc-tabletop-exercise
+performing-red-team-phishing-with-gophish	performing-phishing-simulation-with-gophish
+performing-ssl-tls-security-assessment	performing-ssl-tls-inspection-configuration
+performing-thick-client-application-penetration-test	performing-web-application-penetration-test
+performing-threat-intelligence-sharing-with-misp	collecting-threat-intelligence-with-misp
+performing-timeline-reconstruction-with-plaso	performing-log-analysis-for-forensic-investigation
+performing-web-application-penetration-test	dast-scanning, performing-thick-client-application-penetration-test, performing-web-application-vulnerability-triage
+performing-web-application-vulnerability-triage	performing-web-application-penetration-test
+performing-web-cache-deception-attack	performing-web-cache-poisoning-attack
+performing-web-cache-poisoning-attack	performing-web-cache-deception-attack
+performing-windows-artifact-analysis-with-eric-zimmerman-tools	parsing-artifacts-with-eric-zimmerman-tools
+performing-wireless-network-penetration-test	conducting-wireless-network-penetration-test
+perplexity-search	scientific-thinking-literature-review
+persona-event-coordinator	persona-hr-coordinator
+persona-hr-coordinator	persona-event-coordinator
+persona-researcher	agent-researcher
+perturb-seq	perturb-seq-analysis
+perturb-seq-analysis	perturb-seq
+phoenix-requirements-engineer	phoenix-security-engineer
+phoenix-security-engineer	phoenix-requirements-engineer
+photoshop	adobe
+physical-ai-defect-image-generation	cdf-defect-image-generation
+physical-ai-video-data-augmentation	cdf-video-data-augmentation
+pii-hunter	security-bounty-hunter
+pinia	vue-pinia-best-practices
+pinterest-ads	x-ads
+pipedrive-automation	hubspot-automation
+pipeline-security	github-actions-gen
+pitch-deck	pitch-deck-reviewer, pitch-deck-visuals
+pitch-deck-reviewer	pitch-deck
+pitch-deck-visuals	pitch-deck
+plan-aso	aso
+plan-ceo-review	gstack-openclaw-ceo-review, plan-pipeline-ceo-review
+plan-design-review	gstack-openclaw-ceo-review
+plan-devex-review	devex-review
+plan-eng-review	plan-pipeline-eng-review
+plan-pipeline-ceo-review	gstack-openclaw-ceo-review, plan-ceo-review
+plan-pipeline-eng-review	plan-eng-review
+plan-pipeline-execute	plan-pipeline
+plan-pipeline-start	plan-pipeline
+plan-pipeline-validate	plan-pipeline
+plan-privacy-compliance	data-privacy-compliance
+plan-readiness-review	production-readiness-review
+plan-rls-audit	plan-security-audit
+plan-security-audit	audit-security, plan-rls-audit
+plan-task	agent-specification
+planning-campaigns	ai-video-producer
+planning-with-files-ar	planning-with-files-es
+planning-with-files-de	planning-with-files-es
+planning-with-files-es	planning-with-files-ar
+planning-with-files-zh	planning-with-files-es
+planning-with-files-zht	planning-with-files-es
+plannotator-annotate	plannotator-review
+playerok-connector	funpay-connector
+playwright-recording	remotion-create
+pnpm	pnpm-pro
+podcast-transcript-search	youtube-transcript-search
+pol-probe	pol-probe-advisor
+pol-probe-advisor	pol-probe
+policy-as-code	sec-policy-as-code
+policy-headline-interpreter-skill	earnings-calendar-planner-skill, earnings-momentum-setup-skill, earnings-preview-skill, earnings-reaction-interpreter-skill, gap-open-interpreter-skill, pead-opportunity-skill
+polygon-automation	polygon-io-automation
+post-issue-comment	post-review-comments
+post-quantum-cryptography-check	migrating-to-post-quantum-cryptography, performing-post-quantum-cryptography-migration
+post-review-comments	post-issue-comment
+post-training-grpo-rl-training	grpo-rl-training
+post-training-miles	miles-rl-training
+postgrid-automation	postgrid-verify-automation
+postgrid-verify-automation	postgrid-automation
+postiz	social-publishing
+postman-collection-generator	postman-testcase-generator
+postman-testcase-generator	postman-collection-generator
+postmark-automation	templated-automation
+powershell-module-architect	powershell-ui-architect
+powershell-ui-architect	powershell-module-architect
+pr-etiquette	oss-contribution
+pr-shepherd	shepherd-pr
+prd-implementation-precheck	agent-specification
+premarket-trade-checklist-skill	trade-plan-builder-skill
+premiere	adobe
+priceru-connector	apteka-connector, eapteka-connector, uteka-connector, zdravcity-connector
+pricewin-hotel-deal-finder	pricewin-hotel-search
+pricewin-price-comparison	pricewin-hotel-search
+pricing-change-strategist	pricing-strategist
+pricing-strategist	pricing-change-strategist
+prime-editing-design	prime-editing-screens
+prime-editing-screens	prime-editing-design
+prioritize-features	analyze-feature-requests
+prisma-expert	db-migrator
+prisma-mongodb-upgrade	prisma-orm-setup
+prisma-orm-setup	prisma-postgres-setup
+prisma-postgres-setup	prisma-orm-setup
+prisma-postgres-upgrade	prisma-orm-setup
+prisma-upgrade-v7	prisma-orm-setup
+privacy-and-data-protection	gdpr-compliance, user-data-protection-privacy
+privacy-guard	safety-guard
+product-marketing	marketing-context
+product-requirements	agent-specification
+production-readiness-review	plan-readiness-review
+profile-optimizer	linkedin-profile-optimizer
+programmatic-seo	seo-programmatic, suede-programmatic-seo
+progressive-web-app	pwa-development
+project-bubble-automation	bubble-automation
+prometheus-grafana	prometheus-configuration
+promo-writer	app-promo-guide
+prompt-engineer-toolkit	agent-tester
+prompt-engineering	prompt-engineering-patterns, veo-video-prompting
+prompt-engineering-patterns	prompt-engineering
+protein-binder-design	complexa-binder-design, complexa-design
+public-relations	suede-public-relations
+pva-spec	agent-specification
+pwa-offline-first	capacitor-offline-first, pwa-development
+pwa-patterns	progressive-web-app, pwa-development
+pyaterochka-connector	av-connector, citilink-connector, dixy-connector, goldapple-connector, lavka-connector, megamarket-connector, onlinetrade-connector, perekrestok-connector, vseinstrumenti-connector, yandex-connector, yandex-eda-connector
+pymc-bayesian-modeling	openai-knowledge
+python	rust
+python-development-python-scaffold	javascript-typescript-typescript-scaffold, systems-programming-rust-project
+python-error-handling	error-handling
+python-fastapi-development	supabase-python
+python-testing-patterns	python-testing
+pytorch-lightning	agent-neural-network, pytorch-lightning-distributed
+pytorch-lightning-distributed	pytorch-lightning
+pyvene-interventions	mechanistic-interpretability-pyvene, sparse-autoencoder-training
+qikly	agent-specification
+qms-audit-expert	isms-audit-expert
+quality-management	handle-complaint
+qubrics-email-for-ai-agents	qubrics-email-for-agents
+quickbooks-multi-entity-consolidation	xero-multi-entity-consolidation
+quickbooks-profit-and-loss-review	quickbooks-budget-vs-actual-variance
+qwen-image	grok-video, happyhorse-video, nano-banana-image, seedance-video, veo-video, wan-video
+rag-infrastructure	rag-engineer
+rails-security	django-security
+ralph-tui-create-beads	ralph-tui-create-beads-rust
+ralph-tui-create-beads-rust	ralph-tui-create-beads
+react-expert	react-native-expert
+react-native-design	react-native-dev, react-native-patterns
+react-native-dev	react-native-design, react-native-patterns
+react-native-expert	react-expert
+react-native-patterns	react-native-design, react-native-dev
+react-state-management	react-web
+readonly-sql-guard	safety-guard
+reasoningbank-agentdb	reasoningbank-intelligence
+recipe-backup-sheet-as-csv	gws-sheets-read, recipe-sync-contacts-to-sheet
+recipe-create-events-from-sheet	gws-sheets-read
+recipe-draft-email-from-doc	recipe-save-email-attachments, recipe-save-email-to-doc
+recipe-log-deal-update	gws-sheets-append, gws-sheets-read
+recipe-save-email-attachments	recipe-draft-email-from-doc, recipe-save-email-to-doc
+recipe-save-email-to-doc	recipe-draft-email-from-doc, recipe-save-email-attachments
+recipe-share-doc-and-notify	recipe-create-doc-from-template
+recipe-sync-contacts-to-sheet	recipe-backup-sheet-as-csv
+reddit-ads	x-ads
+reddit-serp	suede-reddit-serp
+redis-add-redis-iris	redis-add-lens
+reference-hunt	agent-specification
+regard-connector	compday-connector
+release-beta	release-stable
+release-management	github-release-management
+release-notes	release-notes-generator
+release-notes-generator	release-notes
+release-stable	release-beta
+remotion	remotion-create
+remotion-best-practices	remotion-create
+remotion-create	remotion-saas, remotion-studio
+remotion-maps	remotion-create
+remotion-markup	remotion-create
+remotion-saas	remotion-create
+remotion-studio	remotion-create
+remotion-video	remotion-create
+remotion-video-creation	remotion-best-practices
+render-cartoon-music-video	render-cinematic-music-video
+render-flat-vector-explainer	remotion-create
+reqnroll-skill	appium-skill, specflow-skill
+research-audience-account-sourcing	research-audience-fit-definition
+research-audience-fit-definition	research-audience-account-sourcing
+research-competitors-edge-cases	research-market-edge-cases
+research-documentation	notion-research-documentation
+research-lookup	scientific-thinking-literature-review
+research-market-edge-cases	research-competitors-edge-cases
+research-ops	automation-audit-ops, ecc-tools-cost-audit, email-ops, finance-billing-ops
+research-tool-updates	skill-scout
+resume-ats-optimizer	tech-resume-optimizer
+resume-bullet-writer	executive-resume-writer, resume-writer
+resume-writer	executive-resume-writer, resume-bullet-writer
+reverse-engineering-rust-malware	analyzing-golang-malware-with-ghidra, reverse-engineering-malware-with-ghidra
+reviews	handle-complaint
+riboseq-preprocessing	riboseq-pipeline
+ring_central-automation	clickup-automation
+route-researcher	agent-researcher
+rp2040-pico	rp2350a-weact
+rp2350a-weact	rp2040-pico
+run-organic-social-account-audit	run-organic-social-platform-research
+run-organic-social-plan-calendar	run-organic-social-account-audit, run-organic-social-platform-research
+run-organic-social-platform-research	run-organic-social-account-audit
+runai-get-cluster-health-summary	runai-get-workload-health-summary
+rust	python
+rust-async-patterns	rust-patterns
+rust-engineer	rust-async-patterns
+rust-patterns	rust-async-patterns
+salary-negotiation-prep	salary-negotiator
+sales-enablement	sales-enablement-kit, suede-sales-enablement
+sales-enablement-kit	sales-enablement, suede-sales-enablement
+salesforce-marketing-cloud-automation	salesforce-automation, salesforce-service-cloud-automation
+salesforce-service-cloud-automation	salesforce-automation, salesforce-marketing-cloud-automation
+sandbox-next	sandbox-stable
+sandbox-stable	sandbox-next
+sast-configuration	sast-scanning, security-scanning-security-sast
+sast-scanning	security-scanning-security-sast
+saucelabs-migration-skill	aws-device-farm-migration-skill, browserstack-migration-skill, cypress-cloud-migration-skill, headspin-migration-skill, kobiton-migration-skill, perfecto-migration-skill
+scan-secrets	ghost-scan-secrets, secrets-scan
+scanning-containers-with-trivy-in-cicd	implementing-aqua-security-for-container-scanning
+scanning-iac-and-images-with-trivy	scanning-docker-images-with-trivy
+scanning-infrastructure-with-nessus	performing-vulnerability-scanning-with-nessus
+schema-markup	seo-schema
+scientific-db-openalex-database	scientific-thinking-literature-review
+scientific-db-pubmed-database	scientific-db-openalex-database
+scikit-learn-pro	scikit-learn
+scrapecreators-api	everyinfra-tiktok
+scrapingbee-cli-guard	scrapingbee-cli
+screaming-architecture-rework	guide-screaming-architecture
+search-console	google-search-console-keyword-opportunities, search-console-insights
+search-console-insights	google-search-console-keyword-opportunities, search-console, search-console-setup
+search-console-master-skill	google-search-console-keyword-opportunities, search-console
+search-console-setup	search-console-insights
+search-first	agent-researcher
+search-specialist	agent-researcher
+sec-policy-as-code	policy-as-code
+secrets-manager	env-secrets-manager, secrets-vault-manager
+securing-aws-iam-permissions	aws-iam-best-practices
+securing-github-actions-workflows	github-actions
+securing-helm-chart-deployments	helm-generator
+securing-kubernetes-on-cloud	kubernetes-security
+security-and-hardening	agent-security-hardening
+security-bounty-hunter	bug-bounty
+security-compliance	security-compliance-compliance-check
+security-compliance-compliance-check	security-compliance
+security-pen-testing	api-security-testing
+security-scan-diff	codex-security-diff-scan
+seedance-2-0	seedance-2-0-prompter, seedance-2-5
+seedance-2-0-prompter	seedance-2-0
+seedance-2-5	seedance-2-0
+seedance-v2	kling-ace, wan-2-7
+seedream-by-acedatacloud	clone-ad, seedance-video, suno-by-acedatacloud
+seedream-image	seedream-by-acedatacloud, seedream-codex
+segmentfault	baijiahao, oschina
+selenium-skill	webdriverio-skill
+semantic-versioning	semantic-versioning-pro
+semantic-versioning-pro	semantic-versioning
+semgrep-rule-creator	semgrep-rule-variant-creator
+semgrep-rule-variant-creator	semgrep-rule-creator
+semrush-automation	ahrefs-automation
+send-experiment-designer	ad-test-designer
+senior-computer-vision	computer-vision-expert
+senior-data-engineer	data-engineer
+senior-data-scientist	data-scientist, senior-ml-engineer
+senior-devops	cloud-devops
+senior-ml-engineer	senior-data-scientist, senior-prompt-engineer
+senior-prompt-engineer	senior-ml-engineer
+sentry-browser-sdk	sentry-react-native-sdk
+sentry-fix-issues	agent-debugger
+sentry-instrument	sentry-instrument-logging
+sentry-instrument-logging	sentry-instrument
+sentry-react-sdk	sentry-tanstack-start-sdk
+sentry-tanstack-start-sdk	sentry-react-sdk
+seo	enhance-web-seo
+seo-analysis	tech-seo-audit
+seo-backlinks	seo-backlinks-profile
+seo-backlinks-profile	backlink-check, seo-backlinks
+seo-cluster	keyword-cluster, seo-keyword-cluster
+seo-content-audit	geo-content
+seo-content-brief	content-brief, seo-content-writer
+seo-content-writer	content-brief, seo-content-brief
+seo-gaps-to-social-campaign	ai-search-gaps-to-social-campaign
+seo-geo	web-content
+seo-google	google_search_console-automation
+seo-image-gen	image-gen-prompts
+seo-images	image-seo-audit
+seo-keyword-cluster	keyword-cluster, seo-cluster, seo-keyword-niche
+seo-keyword-niche	seo-keyword-cluster
+seo-posthog	seo-matomo
+seo-programmatic	programmatic-seo, suede-programmatic-seo
+seo-schema	geo-schema
+seo-technical-audit	technical-seo
+sepia-recreate	sepia-refactor, sepia-review, sepia-write
+sepia-refactor	sepia-recreate, sepia-review, sepia-write
+sepia-review	sepia-recreate, sepia-refactor, sepia-write
+sepia-write	sepia-recreate, sepia-refactor, sepia-review
+server-side-conversion-tracking	ads-server-side-tracking
+serving-llms-vllm	vllm-server
+setup-af3_jax-remote-tool	setup-af2ig-remote-tool, setup-af3_torch-remote-tool, setup-colabdesign-remote-tool, setup-ef2inv-remote-tool, setup-esmfold2-remote-tool
+setup-af3_torch-remote-tool	setup-af2ig-remote-tool, setup-af3_jax-remote-tool, setup-boltz-remote-tool, setup-colabdesign-remote-tool, setup-ef2inv-remote-tool, setup-esmfold2-remote-tool, setup-mosaic-remote-tool
+setup-boltz-remote-tool	setup-af2ig-remote-tool, setup-af3_jax-remote-tool, setup-af3_torch-remote-tool, setup-colabdesign-remote-tool, setup-ef2inv-remote-tool, setup-esmfold2-remote-tool, setup-mosaic-remote-tool
+setup-borzoi-remote-tool	setup-borzoi_calico-remote-tool
+setup-borzoi_calico-remote-tool	setup-borzoi-remote-tool
+setup-colabdesign-remote-tool	setup-af2ig-remote-tool, setup-af3_jax-remote-tool, setup-af3_torch-remote-tool, setup-ef2inv-remote-tool, setup-esmfold2-remote-tool
+setup-ef2inv-remote-tool	setup-af2ig-remote-tool, setup-af3_jax-remote-tool, setup-af3_torch-remote-tool, setup-boltz-remote-tool, setup-colabdesign-remote-tool, setup-esmfold2-remote-tool, setup-mosaic-remote-tool
+setup-enformer-remote-tool	setup-enformer_deepmind-remote-tool
+setup-enformer_deepmind-remote-tool	setup-enformer-remote-tool
+setup-esmfold2-remote-tool	setup-af2ig-remote-tool, setup-af3_jax-remote-tool, setup-af3_torch-remote-tool, setup-boltz-remote-tool, setup-colabdesign-remote-tool, setup-ef2inv-remote-tool, setup-mosaic-remote-tool
+setup-mosaic-remote-tool	setup-af2ig-remote-tool, setup-af3_jax-remote-tool, setup-af3_torch-remote-tool, setup-boltz-remote-tool, setup-colabdesign-remote-tool, setup-ef2inv-remote-tool, setup-esmfold2-remote-tool
+setup-openfold3-remote-tool	setup-openfold3_ob0-remote-tool
+setup-openfold3_ob0-remote-tool	setup-openfold3-remote-tool
+setup-rfd4_proteina-remote-tool	setup-complexa-remote-tool
+sglang	serving-llms-vllm
+shadcn	shadcn-vue
+shadcn-ui	stitch-shadcn-ui
+shadcn-vue	shadcn
+share-point-automation	share_point-automation
+share_point-automation	share-point-automation
+shepherd-pr	pr-shepherd
+shopify	shopify-development
+shopify-automation	webflow-automation
+shopify-development	shopify
+short-form-video	short-video-distribution, short-video-scripter
+short-video-distribution	instagram-upload, short-form-video, short-video-scripter
+short-video-scripter	short-form-video, short-video-distribution
+showreel	capture-screenshot
+signed-audit-trails-recipe	protect-mcp-setup
+sionna-install	sionna-rt-install
+sionna-rt-install	sionna-install
+site-to-ios-app	android-app-factory
+skill-article	article
+skill-creation-guide	create-skill
+skill-improver	code-improver
+skill-study	learn-feynman
+skypilot-multi-cloud-orchestration	infrastructure-skypilot
+slack-to-teams	ms-teams-apps
+slime-rl-training	miles-rl-training
+smart-contract-audit	security-bounty-hunter
+sms-alert-automation	close-automation, klaviyo-automation
+social-media-finder-skill	google-social-media-finder
+social-publisher	social-publishing
+social-publishing	social-publisher
+socket-dep-cleanup	socket-dep-replace
+socket-dep-patch	socket-dep-upgrade
+socket-dep-replace	socket-dep-cleanup
+socket-dep-upgrade	socket-dep-patch
+software-design-principles	architectural-design-principles
+sohu	aliyun-community, douban, infoq, jianshu, modelscope, netease, tencentcloud-community, volcengine-community
+solana-audit	security-bounty-hunter
+sora-video	midjourney-image
+sound-effects	elevenlabs-sound-effects
+source-command-add-new-projects	source-command-sync-index
+source-command-analyze-index	source-command-organise, source-command-review-frontend, source-command-review-readme
+source-command-organise	source-command-related-repos, source-command-review-readme
+source-command-related-repos	source-command-organise
+source-command-review-frontend	source-command-review-readme, source-command-sync-data
+source-command-review-readme	source-command-organise, source-command-review-frontend
+source-command-sync-data	source-command-review-frontend
+source-command-sync-index	source-command-add-new-projects
+sparc-implement	agent-pseudocode
+sparc-methodology	agent-pseudocode, agent-refinement, agent-specification
+sparc-refine	agent-refinement
+sparc-spec	agent-specification
+spark-engineer	spark-optimization
+sparse-autoencoder-training	pyvene-interventions
+spec-driven-development	agent-specification, intent-driven-development, spec-driven-tests
+spec-driven-tests	agent-specification, doubt-driven-development, spec-driven-development
+spec-to-repo	agent-specification
+specflow-skill	cucumber-skill
+speech-to-text	elevenlabs-stt
+sql-database-assistant	cloudflare-d1, db-migrator
+sqp2_tool_descriptive_step	sqp2_tool_catalog_clean
+sqp2_tool_instructed	sqp2_tool_catalog_clean
+sqp3_forced_language	sqp3_plain_english_override
+sre-incident-response	ai-sre-incident-response
+sspai	huaweicloud-blog
+startup-analyst	startup-business-analyst-market-opportunity
+startup-financial-modeling	financial-modeling, startup-business-analyst-financial-projections
+stitch-react-components	stitch-react-native
+stitch-react-native	stitch-react-components
+stitch-remotion	remotion-create
+stripe-integration	stripe-integration-expert, web-payments
+stripe-integration-expert	stripe-integration, web-payments
+study-tutor	exam-review, exam-tutor
+substrate-vulnerability-scanner	cairo-vulnerability-scanner
+suede-ab-testing	ab-testing
+suede-ad-creative	ad-creative
+suede-churn-prevention	churn-prevention
+suede-co-marketing	co-marketing
+suede-cold-email	cold-email
+suede-community-marketing	community-marketing
+suede-competitor-profiling	competitor-profiling
+suede-content-strategy	social-strategy
+suede-customer-research	customer-research
+suede-directory-submissions	directory-submissions
+suede-free-tools	free-tools
+suede-influencer-outreach	influencer-outreach
+suede-lead-magnets	lead-magnets
+suede-link-outreach	honest-link-outreach
+suede-marketing-council	council, marketing-council
+suede-marketing-plan	marketing-plan
+suede-product-marketing	product-marketing
+suede-programmatic-seo	programmatic-seo, seo-programmatic
+suede-public-relations	public-relations
+suede-reddit-serp	reddit-serp
+suede-revops	revops
+suede-sales-enablement	sales-enablement, sales-enablement-kit
+suno-music	suno-ace
+supabase	supabase-js
+superset-fleet	herdr-fleet, orca-fleet, tmux-fleet
+survey-monkey-automation	survey_monkey-automation
+survey_monkey-automation	survey-monkey-automation
+svelte-pro	vue-pro
+swarm-advanced	agent-swarm
+swarm-init	agent-swarm, agent-swarm-pr
+swarm-orchestration	agent-swarm
+swift-concurrency-expert	swift-expert
+swift-patterns	swiftui-best-practices
+swiftui-expert-skill	swiftui-best-practices
+swiftui-patterns	swiftui-best-practices
+systematic-literature-review	literature-review
+systems-awareness-iceberg	aspirational-systems-iceberg
+systems-programming-rust-project	python-development-python-scaffold
+tailwind-design-system	design-system-generator, design-system-starter
+taleb-perspective	avatar-nassim-taleb-risk
+talking-head-production	p-video-avatar
+tao-analyze-changenet-rca	tao-analyze-gaps-visual-changenet, tao-train-visual-changenet
+tao-analyze-detection-kpi	tao-analyze-gaps-od-map
+tao-analyze-gaps-od-map	tao-analyze-detection-kpi
+tao-analyze-gaps-visual-changenet	tao-analyze-changenet-rca, tao-route-visual-changenet-samples
+tao-analyze-gaps-vlm-bcq	tao-analyze-detection-kpi, tao-analyze-gaps-od-map
+tao-convert-dataset-format	tao-validate-dataset-format
+tao-finetune-cosmos-embed	tao-finetune-cosmos-reason
+tao-finetune-cosmos-reason	tao-finetune-cosmos-embed
+tao-finetune-kumo-anomaly	tao-finetune-kumo-forecast
+tao-finetune-kumo-forecast	tao-finetune-kumo-anomaly
+tao-mine-aoi-images	tao-mine-nearest-neighbors
+tao-mine-nearest-neighbors	tao-mine-aoi-images
+tao-route-visual-changenet-samples	tao-analyze-gaps-visual-changenet
+tao-run-deft-aoi	tao-run-deft-aoi-cosmos3, tao-run-deft-object-detection, tao-run-deft-pas
+tao-run-deft-aoi-cosmos3	tao-run-deft-aoi, tao-run-deft-pas
+tao-run-deft-object-detection	tao-run-deft-aoi, tao-run-deft-aoi-cosmos3, tao-run-deft-pas
+tao-run-dinov3-ssl-deft	tao-run-automl, tao-run-deft-aoi, tao-run-deft-pas
+tao-run-on-brev	tao-run-on-docker
+tao-run-on-docker	tao-run-on-brev, tao-run-on-kubernetes, tao-run-on-slurm, tao-run-on-virtualenv
+tao-run-on-kubernetes	tao-run-on-docker, tao-run-on-slurm, tao-run-on-virtualenv
+tao-run-on-slurm	mcore-run-on-slurm, tao-run-on-docker, tao-run-on-kubernetes, tao-run-on-virtualenv
+tao-run-on-virtualenv	tao-run-on-docker, tao-run-on-kubernetes, tao-run-on-slurm
+tao-train-action-recognition	tao-train-metric-learning-recognition, tao-train-reid
+tao-train-depth-anything-v2	tao-train-fast-foundation-stereo, tao-train-foundation-stereo
+tao-train-fast-foundation-stereo	tao-train-depth-anything-v2, tao-train-foundation-stereo
+tao-train-foundation-stereo	tao-train-depth-anything-v2, tao-train-fast-foundation-stereo
+tao-train-metric-learning-recognition	tao-train-action-recognition, tao-train-reid
+tao-train-optical-inspection	tao-train-visual-changenet
+tao-train-reid	tao-train-action-recognition, tao-train-metric-learning-recognition
+tao-train-visual-changenet	tao-analyze-changenet-rca, tao-train-optical-inspection
+tao-validate-dataset-format	tao-convert-dataset-format
+taobao-connector	av-connector, avito-connector, citilink-connector, dixy-connector, dns-connector, goldapple-connector, lamoda-connector, lavka-connector, megamarket-connector, onlinetrade-connector, perekrestok-connector, pyaterochka-connector, vseinstrumenti-connector, yandex-connector, yandex-eda-connector
+taobao-keyword-search	taobao-shop-catalog
+taobao-product-detail	1688-product-detail, amazon-product-detail, ecommerce-product-detail, etsy-product-detail, taobao-product-reviews, walmart-product-detail, walmart-product-reviews
+taobao-product-reviews	1688-product-detail, amazon-product-detail, etsy-product-detail, taobao-product-detail, walmart-product-detail, walmart-product-reviews
+taobao-shop-catalog	taobao-keyword-search
+taste	remotion-create
+tax-prep	tax-season-organizer
+tdd-workflow	agent-tdd-london-swarm
+team-agent-orchestration	multi-agent-orchestration
+team-audio	team-combat
+team-combat	agent-tester, team-audio
+team-level	agent-tester, team-narrative
+team-narrative	team-level
+team-polish	agent-tester
+team-qa	agent-tester
+tech-debt	tech-debt-burndown, tech-debt-tracker
+tech-debt-burndown	tech-debt, tech-debt-tracker
+tech-debt-tracker	tech-debt, tech-debt-burndown
+tech-resume-optimizer	resume-ats-optimizer
+tech-seo-audit	technical-seo
+technological-pedagogical-content-knowledge-developer	pedagogical-content-knowledge-developer
+templated-automation	postmark-automation
+temporal-python-testing	temporal-python-pro
+tencent-upload	alipay-upload, baijiahao-upload, dayu-upload, douyin-upload, facebook-upload, hupu-upload, instagram-upload, kuaishou-upload, meta-upload, weibo-upload, xiaohongshu-upload, youtube-upload, zhihu-upload
+tencentcloud-cls	tencentcloud-cls-alarm
+tencentcloud-cls-alarm	tencentcloud-cls
+tencentcloud-community	aliyun-community, douban, infoq, jianshu, modelscope, netease, sohu, volcengine-community
+terminal-ops	automation-audit-ops, ecc-guide, email-ops, research-ops
+test-framework-migration-skill	playwright-migrate
+test-gaps	test-coverage-improver
+test-generator	agent-tester, api-tester
+test-playwright	test-qa
+test-qa	test-playwright
+testing-api-authentication-weaknesses	agent-tester
+testing-for-json-web-token-vulnerabilities	testing-jwt-token-security
+testing-for-xml-injection-vulnerabilities	testing-for-xxe-injection-vulnerabilities
+testing-for-xss-vulnerabilities	testing-for-xss-vulnerabilities-with-burpsuite
+testing-for-xss-vulnerabilities-with-burpsuite	testing-for-xss-vulnerabilities
+testing-for-xxe-injection-vulnerabilities	testing-for-xml-injection-vulnerabilities
+testing-livekit-agents	building-livekit-agents, debugging-livekit-agents
+testing-mobile-api-authentication	testing-api-authentication-weaknesses
+testing-oauth2-implementation-flaws	exploiting-oauth-misconfiguration
+testing-patterns	javascript-testing-patterns
+testing-websocket-api-security	exploiting-websocket-vulnerabilities
+text-to-speech	ai-voice-cloning
+thermo-nuclear-code-quality-review	thermo-nuclear-review
+thermo-nuclear-review	thermo-nuclear-code-quality-review
+thirdparty-ui-ux-pro-max	ui-ux-pro-max
+threads	facebook, instagram
+threat-modeling-expert	threat-modeling
+ticket-reply	support-replies
+tidy	review
+tidy-notes	notecheck
+tiktok-ads	x-ads
+tiktok-ads-audience-targeting-analysis	bing-ads-audience-targeting-analysis, facebook-ads-audience-targeting-analysis
+tiktok-ads-budget-pacing	amazon-ads-budget-pacing, bing-ads-budget-pacing, facebook-ads-budget-pacing, google-ads-budget-pacing, linkedin-ads-budget-pacing
+tiktok-ads-client-report	amazon-ads-client-report, bing-ads-client-report, bing-ads-performance-report, facebook-ads-client-report, facebook-ads-performance-report, google-ads-client-report, google-ads-performance-report, linkedin-ads-client-report, tiktok-ads-performance-report
+tiktok-ads-creative-fatigue-and-refresh-cadence	facebook-ads-creative-fatigue, linkedin-ads-creative-fatigue
+tiktok-ads-creative-performance-analysis	facebook-ads-creative-performance-analysis, linkedin-ads-creative-performance-analysis
+tiktok-ads-performance-report	amazon-ads-client-report, amazon-ads-performance-report, bing-ads-client-report, bing-ads-performance-report, facebook-ads-client-report, facebook-ads-performance-report, google-ads-client-report, google-ads-performance-report, linkedin-ads-client-report, linkedin-ads-performance-report, tiktok-ads-client-report
+tiktok-hashtag-videos	tiktok-profile-videos, tiktok-search-videos
+tiktok-profile-videos	tiktok-hashtag-videos, tiktok-search-videos
+tiktok-search-videos	tiktok-hashtag-videos, tiktok-profile-videos
+tilegym-cutile-autotuning	tilegym-cutile-python
+tilegym-cutile-python	tilegym-cutile-autotuning
+tm-security-review	gha-security-review
+tmux-fleet	herdr-fleet, orca-fleet, superset-fleet
+to-prd	code-to-prd
+todo-dev	todo-dev-team
+todo-dev-team	todo-dev
+toggl-automation	clockify-automation
+tokenization-huggingface-tokenizers	huggingface-tokenizers
+tooluniverse-admet-prediction	admet-prediction
+tooluniverse-antigravity-plugin	tooluniverse-codex-plugin
+tooluniverse-clinical-trial-design	tooluniverse-clinical-trial-protocol
+tooluniverse-clinical-trial-matching	tooluniverse-clinical-trial-protocol
+tooluniverse-clinical-trial-protocol	tooluniverse-clinical-trial-design, tooluniverse-clinical-trial-matching
+tooluniverse-codex-plugin	tooluniverse-antigravity-plugin
+tooluniverse-disease-research	tooluniverse-drug-repurposing, tooluniverse-drug-research, tooluniverse-infectious-disease, tooluniverse-target-research
+tooluniverse-drug-drug-interaction	tooluniverse-drug-mechanism-research, tooluniverse-drug-research, tooluniverse-drug-synergy
+tooluniverse-drug-mechanism-research	tooluniverse-drug-drug-interaction, tooluniverse-drug-research, tooluniverse-target-research
+tooluniverse-drug-repurposing	tooluniverse-drug-research, tooluniverse-drug-synergy, tooluniverse-infectious-disease, tooluniverse-target-research
+tooluniverse-drug-research	tooluniverse-disease-research, tooluniverse-drug-drug-interaction, tooluniverse-drug-mechanism-research, tooluniverse-drug-repurposing
+tooluniverse-drug-synergy	tooluniverse-drug-drug-interaction, tooluniverse-drug-repurposing
+tooluniverse-enzyme-design	tooluniverse-enzyme-kinetics
+tooluniverse-enzyme-kinetics	tooluniverse-enzyme-design
+tooluniverse-infectious-disease	tooluniverse-disease-research, tooluniverse-drug-repurposing, tooluniverse-target-research
+tooluniverse-mendelian-randomization	mendelian-randomization
+tooluniverse-metabolomics	tooluniverse-metabolomics-analysis
+tooluniverse-metabolomics-pathway	tooluniverse-metabolomics-analysis
+tooluniverse-microbiome-research	tooluniverse-disease-research
+tooluniverse-protein-structure-prediction	tooluniverse-protein-structure-retrieval
+tooluniverse-protein-structure-retrieval	tooluniverse-protein-structure-prediction
+tooluniverse-rare-disease-diagnosis	tooluniverse-rare-disease-genomics
+tooluniverse-scientific-peer-review	scientific-thinking-literature-review
+tooluniverse-scvi-tools	scvi-tools
+tooluniverse-sequence-analysis	tooluniverse-sequence-retrieval
+tooluniverse-sequence-retrieval	tooluniverse-sequence-analysis
+tooluniverse-spatial-omics-analysis	tooluniverse-spatial-transcriptomics
+tooluniverse-spatial-transcriptomics	tooluniverse-spatial-omics-analysis
+tooluniverse-target-research	tooluniverse-disease-research, tooluniverse-drug-mechanism-research, tooluniverse-drug-repurposing
+torch_geometric	torch-geometric
+trader-portfolio	trader-portfolio-cg
+trader-portfolio-cg	trader-portfolio
+transcriptapi	youtube-api, youtube-data
+transformers	transformers-js
+trello	trello-automation
+trello-automation	trello
+triaging-vulnerabilities-with-ssvc-framework	exploiting-vulnerabilities-with-metasploit-framework
+triton-onnx-model-repository	triton-pytorch-model-repository
+triton-pytorch-model-repository	triton-onnx-model-repository
+trl-training	fine-tuning-with-trl
+typography-scale-builder	modular-scale-typography
+ui-ux-designer	ux-researcher-designer
+ui-ux-pro-max	thirdparty-ui-ux-pro-max
+unhappy	audit-ui-states
+unified-notifications-ops	automation-audit-ops, email-ops
+universal-exam-cram-coach	exam-cram, exam-review
+unslop-commit	genshijin-commit
+unsloth	fine-tuning-unsloth
+update-release-notes	openseo-release-notes, write-release-notes
+upstash-box-js	upstash-box-py
+upstash-box-py	upstash-box-js
+user-story-mapping	user-story-mapping-workshop
+using-git-worktrees	git-worktree, git-worktrees
+uspto-database	scientific-db-uspto-database
+uteka-connector	apteka-connector, eapteka-connector, priceru-connector, zdravcity-connector
+ux-researcher-designer	agent-researcher, ui-ux-designer
+ux-writing-es	ux-writing
+v3-ddd-architecture	ddd-architecture
+v3-swarm-coordination	agent-swarm
+value-dividend-candidate-skill	dividend-change-explainer-skill, dividend-growth-entry-skill
+variant-calling	gatk-variant-calling
+variant-surveillance	pathogen-variant-surveillance
+vcp-breakout-scan-skill	breakout-candidate-finder-skill
+vector-database-engineer	vector-database-ops
+vector-database-ops	vector-database-engineer
+veo-video	grok-video, happyhorse-video, nano-banana-image, seedance-video, wan-video
+vercel	access-protected-vercel-deployment
+vercel-react-native-skills	react-native-design, react-native-dev
+verifying	candidate2
+vibe-debug	oma-debug
+video	heygen-best-practices, remotion-create
+video-content-strategist	video-marketer
+video-director	app-promo-guide
+video-gen	seedance-video
+video-production-studio	fal-video-production
+video-shotcraft	remotion-create
+video-toolkit	remotion-create
+vitest	vitest-skill
+vkusvill-connector	metro-connector, nutrition-analyzer
+vllm-server	serving-llms-vllm
+voice-ai-development	voice-ai-engine-development
+voice-ai-pro	voice-ai-development, voice-ai-engine-development
+voice-extractor	brand-voice-extractor
+volcengine-community	aliyun-community, douban, infoq, jianshu, modelscope, netease, sohu, tencentcloud-community
+vseinstrumenti-connector	av-connector, citilink-connector, dixy-connector, goldapple-connector, lavka-connector, onlinetrade-connector, perekrestok-connector, pyaterochka-connector, yandex-eda-connector
+vss-ask-video	vss-summarize-video
+vss-generate-video-report-rag	vss-generate-video-report
+vss-summarize-video	vss-ask-video
+vue-best-practices	vue-pinia-best-practices
+vue-patterns	clerk-vue-patterns, vue-pinia-best-practices, vue-pro
+vue-pinia-best-practices	vue-best-practices
+vue-pro	svelte-pro
+vulnerability-triage-brocards	security-bounty-hunter
+walmart-category-listing	walmart-keyword-search
+walmart-keyword-search	walmart-category-listing
+walmart-product-detail	1688-product-detail, amazon-product-detail, etsy-product-detail, walmart-product-reviews
+walmart-product-reviews	1688-product-detail, amazon-product-detail, etsy-product-detail, taobao-product-detail, taobao-product-reviews, walmart-product-detail
+wan-2-7	seedance-v2
+wan-video	seedance-video
+wave-accounting-automation	stripe-automation, zoho_invoice-automation
+wave_accounting-automation	clickup-automation
+web-frameworks	turborepo-caching
+web-games	pc-games
+web-performance	performance-optimization, web-performance-optimization
+web-performance-optimization	performance-optimization
+web-search	tavily-web
+web3-audit	web3-bug-classes
+web3-bug-classes	web3-audit
+web3-hunt-foundation	security-bounty-hunter
+webapp-to-capacitor	framework-to-capacitor
+webflow-automation	agility-cms-automation, shopify-automation
+webinar	webinar-plan
+webinar-content-repurposer	content-repurposer, webinar-to-content-multiplier
+website-design-system	design-system-starter
+website-to-video	app-promo-guide, music-to-video
+wechat-upload	dayu-upload, instagram-upload, xueqiu-upload, zhihu-upload
+weekly-wrap	friday-brief
+weibo-upload	alipay-upload, baijiahao-upload, dayu-upload, douyin-upload, facebook-upload, hupu-upload, instagram-upload, kuaishou-upload, meta-upload, tencent-upload, wechat-upload, xiaohongshu-upload, xueqiu-upload, youtube-upload, zhihu-upload
+whole-genome-alignment	whole-genome-duplication
+whole-genome-duplication	whole-genome-alignment
+wiki-researcher	agent-researcher
+wolfram-alpha-api-automation	alpha-vantage-automation
+work-with-creators	work-with-creators-brief-writer, work-with-creators-creator-discovery, work-with-creators-creator-vetting
+work-with-creators-brief-writer	work-with-creators
+work-with-creators-creator-discovery	work-with-creators
+work-with-creators-creator-vetting	work-with-creators
+workflow-orchestration-patterns	temporal-python-pro
+workflow-ship-and-observe	deploy-npm
+workspace-surface-audit	automation-audit-ops
+worktree-manager-skill	git-worktree, git-worktree-manager
+wrike-automation	clickup-automation
+write-release-notes	openseo-release-notes, update-release-notes, write-docs
+writing-clearly-and-concisely	write-concisely
+x-ads	tiktok-ads
+x-tweet-by-conversation	x-tweet-by-url, x-tweet-search
+x-tweet-by-url	x-tweet-by-conversation, x-tweet-search, x-tweet-search-by-query
+x-tweet-search	x-tweet-by-conversation, x-tweet-by-url, x-tweet-search-by-query
+x-tweet-search-by-query	x-tweet-by-url, x-tweet-search
+xero-multi-entity-consolidation	quickbooks-multi-entity-consolidation
+xero-profit-and-loss-review	quickbooks-budget-vs-actual-variance
+xiaohongshu-note-detail	everyinfra-xiaohongshu, xiaohongshu-search, xiaohongshu-search-full, xiaohongshu-user-profile
+xiaohongshu-search	everyinfra-xiaohongshu, xiaohongshu-note-detail, xiaohongshu-search-full, xiaohongshu-user-profile
+xiaohongshu-search-full	everyinfra-xiaohongshu, xiaohongshu-note-detail, xiaohongshu-search, xiaohongshu-user-profile
+xiaohongshu-upload	alipay-upload, baijiahao-upload, bilibili-upload, dayu-upload, douyin-upload, facebook-upload, hupu-upload, instagram-upload, kuaishou-upload, meta-upload, tencent-upload, weibo-upload, youtube-upload, zhihu-upload
+xiaohongshu-user-profile	everyinfra-xiaohongshu, xiaohongshu-note-detail, xiaohongshu-search, xiaohongshu-search-full
+xueqiu-upload	dayu-upload, wechat-upload, zhihu-upload
+yandex-eda-connector	av-connector, dixy-connector, goldapple-connector, lavka-connector, onlinetrade-connector, perekrestok-connector, pyaterochka-connector, vseinstrumenti-connector, yandex-connector
+youtube-api	transcriptapi, youtube-data
+youtube-api-skill	google-image-api-skill, google-maps-api-skill, google-maps-reviews-api-skill, google-maps-search-api-skill, google-news-api-skill, youtube-batch-transcript-extractor-api-skill, youtube-channel-api-skill, youtube-comments-api-skill, youtube-search-api-skill, youtube-transcript-analysis-api-skill, youtube-transcript-extractor-api-skill, youtube-video-api-skill, zhihu-search-api-skill
+youtube-batch-transcript-extractor-api-skill	google-image-api-skill, google-maps-api-skill, google-maps-reviews-api-skill, google-maps-search-api-skill, google-news-api-skill, youtube-api-skill, youtube-channel-api-skill, youtube-comments-api-skill, youtube-search-api-skill, youtube-transcript-analysis-api-skill, youtube-transcript-extractor-api-skill, youtube-video-api-skill, zhihu-search-api-skill
+youtube-channel-api-skill	google-image-api-skill, google-maps-api-skill, google-maps-reviews-api-skill, google-maps-search-api-skill, google-news-api-skill, youtube-api-skill, youtube-batch-transcript-extractor-api-skill, youtube-comments-api-skill, youtube-search-api-skill, youtube-transcript-analysis-api-skill, youtube-transcript-extractor-api-skill, youtube-video-api-skill, zhihu-search-api-skill
+youtube-comments-api-skill	google-image-api-skill, google-maps-api-skill, google-maps-reviews-api-skill, google-maps-search-api-skill, google-news-api-skill, youtube-api-skill, youtube-batch-transcript-extractor-api-skill, youtube-channel-api-skill, youtube-search-api-skill, youtube-transcript-analysis-api-skill, youtube-transcript-extractor-api-skill, youtube-video-api-skill, zhihu-search-api-skill
+youtube-data	transcriptapi, youtube-api
+youtube-producer	ai-video-producer
+youtube-search-api-skill	google-image-api-skill, google-maps-api-skill, google-maps-reviews-api-skill, google-maps-search-api-skill, google-news-api-skill, youtube-api-skill, youtube-batch-transcript-extractor-api-skill, youtube-channel-api-skill, youtube-comments-api-skill, youtube-transcript-analysis-api-skill, youtube-transcript-extractor-api-skill, youtube-video-api-skill, zhihu-search-api-skill
+youtube-thumbnail	generate-youtube-thumbnail, youtube-thumbnail-design
+youtube-thumbnail-design	generate-youtube-thumbnail, youtube-thumbnail
+youtube-transcript	baoyu-youtube-transcript
+youtube-transcript-extractor-api-skill	google-image-api-skill, google-maps-api-skill, google-maps-reviews-api-skill, google-maps-search-api-skill, google-news-api-skill, youtube-api-skill, youtube-batch-transcript-extractor-api-skill, youtube-channel-api-skill, youtube-comments-api-skill, youtube-search-api-skill, youtube-transcript-analysis-api-skill, youtube-video-api-skill, zhihu-search-api-skill
+youtube-transcript-search	podcast-transcript-search
+youtube-upload	alipay-upload, baijiahao-upload, dayu-upload, facebook-upload, hupu-upload, instagram-upload, meta-upload, tencent-upload, weibo-upload, zhihu-upload
+youtube-video-api-skill	google-image-api-skill, google-maps-api-skill, google-maps-reviews-api-skill, google-maps-search-api-skill, google-news-api-skill, youtube-api-skill, youtube-batch-transcript-extractor-api-skill, youtube-channel-api-skill, youtube-comments-api-skill, youtube-search-api-skill, youtube-transcript-analysis-api-skill, youtube-transcript-extractor-api-skill, zhihu-search-api-skill
+zdravcity-connector	apteka-connector, eapteka-connector, priceru-connector, uteka-connector
+zero-hallucination-coder	agent-coder
+zero-trust	zero-trust-architect
+zero-trust-architect	zero-trust
+zhihu-search-api-skill	google-image-api-skill, google-maps-api-skill, google-maps-reviews-api-skill, google-maps-search-api-skill, google-news-api-skill, youtube-api-skill, youtube-batch-transcript-extractor-api-skill, youtube-channel-api-skill, youtube-comments-api-skill, youtube-search-api-skill, youtube-transcript-analysis-api-skill, youtube-transcript-extractor-api-skill, youtube-video-api-skill
+zhihu-upload	dayu-upload, instagram-upload, meta-upload, wechat-upload, xueqiu-upload
+zoho-automation	clickup-automation
+zoho-books-automation	zoho_invoice-automation
+zoho-crm-automation	zoho_bigin-automation
+zoho-desk-automation	freshdesk-automation
+zoho_bigin-automation	clickup-automation
+zoho_desk-automation	clickup-automation
+zoho_inventory-automation	clickup-automation
+zoho_invoice-automation	clickup-automation
+zoho_mail-automation	clickup-automation
+zz-review-empty	zz-review-escape
+zz-review-escape	zz-review-empty
